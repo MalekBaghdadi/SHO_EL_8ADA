@@ -1,34 +1,54 @@
-import type { Meal, Mood, Protein, Source } from "../types";
+import type { Meal, Mode, Mood, Protein, Quick, Source } from "../types";
 
-export const MEALS: { value: Meal; label: string; emoji: string; hint: string }[] = [
-  { value: "breakfast", label: "Breakfast", emoji: "🍳", hint: "Terwi2a" },
-  { value: "lunch", label: "Lunch", emoji: "🍲", hint: "8ada" },
-  { value: "dinner", label: "Dinner", emoji: "🌙", hint: "3asha" },
-  { value: "dessert", label: "Dessert", emoji: "🍰", hint: "Shi 7elo" },
+export const MODES: { value: Mode; label: string; ask: string }[] = [
+  { value: "all", label: "Everything", ask: "Sho el 8ada?" },
+  { value: "work", label: "Work lunch", ask: "What goes in the box?" },
+  { value: "gym", label: "Gym", ask: "High protein, fewer calories" },
 ];
 
-export const PROTEINS: { value: Protein; label: string; emoji: string }[] = [
-  { value: "chicken", label: "Chicken", emoji: "🍗" },
-  { value: "meat", label: "Meat", emoji: "🥩" },
-  { value: "fish", label: "Fish & seafood", emoji: "🐟" },
-  { value: "veggie", label: "Veggie", emoji: "🥗" },
+export const MEALS: { value: Meal; label: string; hint: string }[] = [
+  { value: "breakfast", label: "Breakfast", hint: "Terwi2a" },
+  { value: "lunch", label: "Lunch", hint: "8ada" },
+  { value: "dinner", label: "Dinner", hint: "3asha" },
+  { value: "dessert", label: "Dessert", hint: "Shi 7elo" },
 ];
 
-export const SOURCES: { value: Source; label: string; emoji: string; hint: string }[] = [
-  { value: "home", label: "Cook at home", emoji: "🏠", hint: "Tabkha" },
-  { value: "out", label: "Order / eat out", emoji: "🛵", hint: "Delivery" },
+export const PROTEINS: { value: Protein; label: string }[] = [
+  { value: "chicken", label: "Chicken" },
+  { value: "meat", label: "Meat" },
+  { value: "fish", label: "Fish" },
+  { value: "veggie", label: "Veggie" },
 ];
 
-export const MOODS: { value: Mood; label: string; emoji: string }[] = [
-  { value: "light", label: "Light", emoji: "🪶" },
-  { value: "heavy", label: "Heavy", emoji: "🏋️" },
-  { value: "comfort", label: "Comfort", emoji: "🫶" },
-  { value: "healthy", label: "Healthy", emoji: "💪" },
-  { value: "quick", label: "Quick", emoji: "⚡" },
-  { value: "sweet", label: "Sweet", emoji: "🍯" },
-  { value: "spicy", label: "Spicy", emoji: "🌶️" },
-  { value: "fresh", label: "Fresh", emoji: "🌿" },
+export const SOURCES: { value: Source; label: string; hint: string }[] = [
+  { value: "home", label: "Cook at home", hint: "Tabkha" },
+  { value: "out", label: "Order or eat out", hint: "Delivery" },
 ];
 
-export const moodLabel = (m: Mood) => MOODS.find((x) => x.value === m)!;
-export const proteinLabel = (p: Protein) => PROTEINS.find((x) => x.value === p)!;
+export const MOODS: { value: Mood; label: string }[] = [
+  { value: "light", label: "Light" },
+  { value: "heavy", label: "Heavy" },
+  { value: "comfort", label: "Comfort" },
+  { value: "healthy", label: "Healthy" },
+  { value: "quick", label: "Quick" },
+  { value: "sweet", label: "Sweet" },
+  { value: "spicy", label: "Spicy" },
+  { value: "fresh", label: "Fresh" },
+];
+
+const QUICK_LABEL: Record<Quick, string> = {
+  cold: "No microwave",
+  fast: "25 min or less",
+  keeps: "Keeps 3+ days",
+  protein: "40 g+ protein",
+  lowcal: "Under 450 kcal",
+  pack: "Easy to carry",
+  breakfast: "Breakfast",
+};
+
+export const QUICKS: Record<Exclude<Mode, "all">, { value: Quick; label: string }[]> = {
+  work: (["cold", "fast", "keeps", "protein", "lowcal", "breakfast"] as Quick[]).map((value) => ({ value, label: QUICK_LABEL[value] })),
+  gym: (["lowcal", "protein", "fast", "pack", "breakfast"] as Quick[]).map((value) => ({ value, label: QUICK_LABEL[value] })),
+};
+
+export const labelOf = <T extends string>(list: { value: T; label: string }[], v: T) => list.find((x) => x.value === v)!.label;

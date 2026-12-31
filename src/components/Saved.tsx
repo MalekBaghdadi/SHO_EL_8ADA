@@ -1,90 +1,73 @@
 import { useState } from "react";
-import type { Dish, HistoryEntry } from "../types";
 import { dishById } from "../data/dishes";
-import DishImage from "./DishImage";
-import Sheet from "./Sheet";
+import type { Dish, HistoryEntry } from "../types";
+import DishGrid from "./DishGrid";
 
 interface Props {
-  open: boolean;
-  onClose: () => void;
   favorites: string[];
   history: HistoryEntry[];
-  onOpenDish: (d: Dish) => void;
+  onOpen: (d: Dish) => void;
+  onToggleFav: (id: string) => void;
   onClearHistory: () => void;
 }
 
+const midnight = (t: number) => new Date(t).setHours(0, 0, 0, 0);
+
 const when = (t: number) => {
-  const days = Math.floor((Date.now() - t) / 86400000);
+  const days = Math.round((midnight(Date.now()) - midnight(t)) / 86400000);
   if (days <= 0) return "Today";
   if (days === 1) return "Yesterday";
   if (days < 7) return `${days} days ago`;
   return new Date(t).toLocaleDateString(undefined, { day: "numeric", month: "short" });
 };
 
-export default function Saved({ open, onClose, favorites, history, onOpenDish, onClearHistory }: Props) {
+export default function Saved({ favorites, history, onOpen, onToggleFav, onClearHistory }: Props) {
   const [tab, setTab] = useState<"fav" | "hist">("fav");
-  const favDishes = favorites.map((id) => dishById.get(id)).filter((d): d is Dish => !!d);
-  const histRows = history.map((h) => ({ h, d: dishById.get(h.id) })).filter((r): r is { h: HistoryEntry; d: Dish } => !!r.d);
+  const favs = favorites.map((id) => dishById.get(id)).filter((d): d is Dish => !!d);
+  const past = history.flatMap((h) => {
+    const d = dishById.get(h.id);
+    return d ? [{ d, at: h.at }] : [];
+  });
+  const shared = { favorites, onOpen, onToggleFav };
 
   return (
-    <Sheet
-      open={open}
-      onClose={onClose}
-      title="Your food"
-      below={
-        <div className="tabs" role="tablist">
-          <button role="tab" aria-selected={tab === "fav"} className={tab === "fav" ? "on" : ""} onClick={() => setTab("fav")}>
-            Favorites · {favDishes.length}
+    <div className="saved">
+      <div className="view-head">
+        <h1>Your food</h1>
+        <div className="segmented" role="group" aria-label="Show">
+          <button aria-pressed={tab === "fav"} onClick={() => setTab("fav")}>
+            Favorites {favs.length > 0 && <small>{favs.length}</small>}
           </button>
-          <button role="tab" aria-selected={tab === "hist"} className={tab === "hist" ? "on" : ""} onClick={() => setTab("hist")}>
-            History · {histRows.length}
+          <button aria-pressed={tab === "hist"} onClick={() => setTab("hist")}>
+            Picked before {past.length > 0 && <small>{past.length}</small>}
           </button>
         </div>
-      }
-    >
+      </div>
+
       {tab === "fav" &&
-        (favDishes.length ? (
-          favDishes.map((d) => <Row key={d.id} dish={d} sub={d.blurb} onClick={() => onOpenDish(d)} />)
+        (favs.length ? (
+          <DishGrid dishes={favs} {...shared} />
         ) : (
-          <p className="list-empty">
-            No favorites yet.
-            <br />
-            Tap the ♡ on any dish to keep it here. Favorites also show up a bit more often.
-          </p>
+          <div className="empty">
+            <h2>No favorites yet</h2>
+            <p>Tap the heart on a dish to keep it here. Favorites also come up a bit more often.</p>
+          </div>
         ))}
+
       {tab === "hist" &&
-        (histRows.length ? (
+        (past.length ? (
           <>
-            {histRows.map(({ h, d }) => (
-              <Row key={h.at} dish={d} sub={when(h.at)} onClick={() => onOpenDish(d)} />
-            ))}
-            <div style={{ textAlign: "center", marginTop: 12 }}>
-              <button className="text-btn" onClick={onClearHistory}>
-                Clear history
-              </button>
-            </div>
+            <DishGrid dishes={past.map((p) => p.d)} note={(_, i) => when(past[i].at)} {...shared} />
+            <button className="btn center" onClick={onClearHistory}>
+              Clear this list
+            </button>
           </>
         ) : (
-          <p className="list-empty">
-            Nothing decided yet.
-            <br />
-            Dishes you pick land here, and the app avoids repeating them for a few days.
-          </p>
+          <div className="empty">
+            <h2>Nothing picked yet</h2>
+            <p>Dishes you say yes to land here. The app avoids repeating them for a few days.</p>
+          </div>
         ))}
-    </Sheet>
-  );
-}
-
-function Row({ dish, sub, onClick }: { dish: Dish; sub: string; onClick: () => void }) {
-  return (
-    <button className="dish-row" onClick={onClick}>
-      <div className="thumb">
-        <DishImage dish={dish} compact />
-      </div>
-      <div className="meta">
-        <div className="nm">{dish.name}</div>
-        <div className="sb">{sub}</div>
-      </div>
-    </button>
+    </div>
   );
 }

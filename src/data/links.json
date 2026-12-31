@@ -1,0 +1,806 @@
+{
+ "mloukhieh": {
+  "site": "Zaatar & Zaytoun",
+  "url": "https://zaatarandzaytoun.com/lebanese-mloukhiya-jute-leaf-stew/"
+ },
+ "fasoulia": {
+  "site": "Zaatar & Zaytoun",
+  "url": "https://zaatarandzaytoun.com/lebanese-fasolia-bi-lahme-white-bean-and-meat-stew/"
+ },
+ "moghrabieh": {
+  "site": "Maureen Abood",
+  "url": "https://maureenabood.com/lebanese-moghrabieh-chicken-couscous-soup/"
+ },
+ "shish-barak": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/shish-barak/"
+ },
+ "riz-djej": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/lebanese-chicken-and-rice/"
+ },
+ "kousa-mahshi": {
+  "site": "Maureen Abood",
+  "url": "https://maureenabood.com/lebanese-stuffed-kousa/"
+ },
+ "sheikh-el-mahshi": {
+  "site": "Zaatar & Zaytoun",
+  "url": "https://zaatarandzaytoun.com/sheikh-el-mahshi-stuffed-eggplant/"
+ },
+ "warak-enab": {
+  "site": "Zaatar & Zaytoun",
+  "url": "https://zaatarandzaytoun.com/grape-leaves/"
+ },
+ "warak-enab-zeit": {
+  "site": "Zaatar & Zaytoun",
+  "url": "https://zaatarandzaytoun.com/vegan-lebanese-stuffed-vine-leaves/"
+ },
+ "mjaddara": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/mujadara/"
+ },
+ "mjaddara-hamra": {
+  "site": "Zaatar & Zaytoun",
+  "url": "https://zaatarandzaytoun.com/mjadara-hamra-red-lentils-with-bulgur-wheat/"
+ },
+ "sayadieh": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/sayadieh/"
+ },
+ "samke-harra": {
+  "site": "Maureen Abood",
+  "url": "https://maureenabood.com/lebanese-spicy-fish-with-tahini-and-pine-nuts/"
+ },
+ "kibbeh-labanieh": {
+  "site": "Zaatar & Zaytoun",
+  "url": "https://zaatarandzaytoun.com/kibbeh-labanieh/"
+ },
+ "kibbeh-sayniyeh": {
+  "site": "Zaatar & Zaytoun",
+  "url": "https://zaatarandzaytoun.com/kibbe-bil-sanieh-kibbeh-traybake/"
+ },
+ "kibbeh-nayyeh": {
+  "site": "Maureen Abood",
+  "url": "https://maureenabood.com/kibbeh-nayeh-the-raw-truth/"
+ },
+ "malfouf": {
+  "site": "Zaatar & Zaytoun",
+  "url": "https://zaatarandzaytoun.com/malfouf/"
+ },
+ "bamieh": {
+  "site": "Zaatar & Zaytoun",
+  "url": "https://zaatarandzaytoun.com/okra/"
+ },
+ "bamieh-zeit": {
+  "site": "Zaatar & Zaytoun",
+  "url": "https://zaatarandzaytoun.com/vegan-okra-in-tomato-sauce-bamia-bzeit/"
+ },
+ "loubieh": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/lebanese-green-beans/"
+ },
+ "hindbeh": {
+  "site": "Zaatar & Zaytoun",
+  "url": "https://zaatarandzaytoun.com/hindbeh/"
+ },
+ "daoud-basha": {
+  "site": "Zaatar & Zaytoun",
+  "url": "https://zaatarandzaytoun.com/dawood-basha/"
+ },
+ "fattet-batenjan": {
+  "site": "Zaatar & Zaytoun",
+  "url": "https://zaatarandzaytoun.com/eggplant-fatteh-fattet-batinjan/"
+ },
+ "moussaka": {
+  "site": "Zaatar & Zaytoun",
+  "url": "https://zaatarandzaytoun.com/lebanese-vegan-moussaka-with-aubergines-and-chickpeas/"
+ },
+ "batata-harra": {
+  "site": "Zaatar & Zaytoun",
+  "url": "https://zaatarandzaytoun.com/batata-harra-spicy-coriander-potatoes/"
+ },
+ "lentil-soup": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/lebanese-crushed-lentil-soup/"
+ },
+ "fattet-djej": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/lebanese-chicken-fatteh/"
+ },
+ "hummus": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/best-hummus/"
+ },
+ "fattet-hummus": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/fattet-hummus/"
+ },
+ "foul": {
+  "site": "Zaatar & Zaytoun",
+  "url": "https://zaatarandzaytoun.com/foul-mudamas/"
+ },
+ "balila": {
+  "site": "Plant Based Folk",
+  "url": "https://plantbasedfolk.com/balila/"
+ },
+ "fattoush": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/lebanese-fattoush-salad/"
+ },
+ "tabbouleh": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/traditional-lebanese-tabbouleh-salad/"
+ },
+ "baba-ghanouj": {
+  "site": "Zaatar & Zaytoun",
+  "url": "https://zaatarandzaytoun.com/baba-ganoush/"
+ },
+ "mtabbal": {
+  "site": "Amira's Pantry",
+  "url": "https://amiraspantry.com/mutabal/"
+ },
+ "labneh": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/labneh/"
+ },
+ "shanklish": {
+  "site": "SBS Food",
+  "url": "https://www.sbs.com.au/food/recipe/shanklish-salad/88t2xnjjc"
+ },
+ "halloumi": {
+  "site": "The Mediterranean Dish",
+  "url": "https://www.themediterraneandish.com/grilled-halloumi/"
+ },
+ "eggs-awarma": {
+  "site": "Hadia's Lebanese Cuisine",
+  "url": "https://hadiaslebanesecuisine.com/blog/awarma/"
+ },
+ "ejjeh": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/ejjeh-lebanese-omelette/"
+ },
+ "makdous": {
+  "site": "Zaatar & Zaytoun",
+  "url": "https://zaatarandzaytoun.com/makdous/"
+ },
+ "laban-khyar": {
+  "site": "Maureen Abood",
+  "url": "https://maureenabood.com/yogurt-cucumber-salad-with-mint/"
+ },
+ "manousheh-zaatar": {
+  "site": "Zaatar & Zaytoun",
+  "url": "https://zaatarandzaytoun.com/zaatar-manakish/"
+ },
+ "manousheh-jebneh": {
+  "site": "Zaatar & Zaytoun",
+  "url": "https://zaatarandzaytoun.com/cheese-manakish/"
+ },
+ "lahm-baajine": {
+  "site": "Zaatar & Zaytoun",
+  "url": "https://zaatarandzaytoun.com/lahm-bi-ajeen/"
+ },
+ "sfiha": {
+  "site": "Cookin' with Mima",
+  "url": "https://www.cookinwithmima.com/lebanese-meat-pies/"
+ },
+ "fatayer-sabanekh": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/spinach-pies/"
+ },
+ "sambousek": {
+  "site": "Zaatar & Zaytoun",
+  "url": "https://zaatarandzaytoun.com/sambousek-lahme/"
+ },
+ "rakakat": {
+  "site": "Maureen Abood",
+  "url": "https://maureenabood.com/cheese-rolls-rakakat/"
+ },
+ "kibbeh": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/kibbeh-balls/"
+ },
+ "falafel": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/falafel/"
+ },
+ "mezze": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/mezze-platter/"
+ },
+ "arayes": {
+  "site": "Zaatar & Zaytoun",
+  "url": "https://zaatarandzaytoun.com/arayes/"
+ },
+ "shawarma": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/chicken-shawarma/"
+ },
+ "shawarma-lahme": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/beef-shawarma/"
+ },
+ "shawarma-plate": {
+  "site": "Amira's Pantry",
+  "url": "https://amiraspantry.com/chicken-shawarma-rice/"
+ },
+ "tawouk": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/shish-tawook/"
+ },
+ "kafta": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/beef-kafta/"
+ },
+ "mashawi": {
+  "site": "The Mediterranean Dish",
+  "url": "https://www.themediterraneandish.com/lamb-kabobs/"
+ },
+ "soujouk": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/ground-beef-eggs/"
+ },
+ "maqanek": {
+  "site": "Hadia's Lebanese Cuisine",
+  "url": "https://hadiaslebanesecuisine.com/blog/makanek/"
+ },
+ "sawda": {
+  "site": "Zaatar & Zaytoun",
+  "url": "https://zaatarandzaytoun.com/chicken-livers-sawdeh/"
+ },
+ "fatteh-shawarma": {
+  "site": "Amira's Pantry",
+  "url": "https://amiraspantry.com/chicken-shawarma-fatta/"
+ },
+ "msakhan": {
+  "site": "The Mediterranean Dish",
+  "url": "https://www.themediterraneandish.com/musakhan-sumac-chicken/"
+ },
+ "maqluba": {
+  "site": "The Mediterranean Dish",
+  "url": "https://www.themediterraneandish.com/maqluba-recipe/"
+ },
+ "mansaf": {
+  "site": "Amira's Pantry",
+  "url": "https://amiraspantry.com/mansaf-recipe/"
+ },
+ "kabsa": {
+  "site": "The Mediterranean Dish",
+  "url": "https://www.themediterraneandish.com/kabsa-saudi-chicken-and-rice/"
+ },
+ "mandi": {
+  "site": "Amira's Pantry",
+  "url": "https://amiraspantry.com/mandi-recipe/"
+ },
+ "ouzi": {
+  "site": "Amira's Pantry",
+  "url": "https://amiraspantry.com/oozy-from-syria/"
+ },
+ "yabra2": {
+  "site": "Zaatar & Zaytoun",
+  "url": "https://zaatarandzaytoun.com/grape-leaves/"
+ },
+ "haraa-osbao": {
+  "site": "Hadia's Lebanese Cuisine",
+  "url": "https://hadiaslebanesecuisine.com/blog/harak-osbao/"
+ },
+ "shakshuka": {
+  "site": "The Mediterranean Dish",
+  "url": "https://www.themediterraneandish.com/shakshuka-recipe/"
+ },
+ "koshari": {
+  "site": "The Mediterranean Dish",
+  "url": "https://www.themediterraneandish.com/egyptian-koshari-recipe/"
+ },
+ "hawawshi": {
+  "site": "The Mediterranean Dish",
+  "url": "https://www.themediterraneandish.com/hawawshi-recipe/"
+ },
+ "couscous": {
+  "site": "Amira's Pantry",
+  "url": "https://amiraspantry.com/chicken-tajine-with-couscous/"
+ },
+ "tagine": {
+  "site": "The Mediterranean Dish",
+  "url": "https://www.themediterraneandish.com/moroccan-chicken-recipe/"
+ },
+ "mutabbaq": {
+  "site": "Theodehlicious",
+  "url": "https://theodehlicious.com/mutabbaq-recipe/"
+ },
+ "burger": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/hamburger-recipe/"
+ },
+ "chicken-burger": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/crispy-fried-chicken-burger/"
+ },
+ "fried-chicken": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/fried-chicken/"
+ },
+ "nuggets": {
+  "site": "Eating Bird Food",
+  "url": "https://www.eatingbirdfood.com/healthy-chicken-nuggets/"
+ },
+ "hot-dog": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/chili-dogs/"
+ },
+ "steak": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/how-to-cook-steak/"
+ },
+ "pizza-margherita": {
+  "site": "Skinnytaste",
+  "url": "https://www.skinnytaste.com/margherita-pizza/"
+ },
+ "pizza-pepperoni": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/pizza-dough-recipe/"
+ },
+ "bolognese": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/spaghetti-bolognese/"
+ },
+ "pesto-pasta": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/pesto-pasta/"
+ },
+ "lasagna": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/lasagna/"
+ },
+ "fettuccine-alfredo": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/fettuccine-alfredo/"
+ },
+ "caesar": {
+  "site": "Eating Bird Food",
+  "url": "https://www.eatingbirdfood.com/grilled-chicken-caesar-salad/"
+ },
+ "greek-salad": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/greek-salad/"
+ },
+ "quinoa-salad": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/quinoa-tabbouleh/"
+ },
+ "salmon": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/baked-salmon/"
+ },
+ "fish-chips": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/crispy-beer-battered-fish/"
+ },
+ "paella": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/spanish-paella/"
+ },
+ "tacos": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/ground-beef-tacos-recipe/"
+ },
+ "burrito": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/beef-burritos/"
+ },
+ "fajitas": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/chicken-fajitas/"
+ },
+ "nachos": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/nachos-cheese-dip-sauce/"
+ },
+ "sushi": {
+  "site": "Just One Cookbook",
+  "url": "https://www.justonecookbook.com/california-roll/"
+ },
+ "ramen": {
+  "site": "Just One Cookbook",
+  "url": "https://www.justonecookbook.com/homemade-chashu-miso-ramen/"
+ },
+ "gyoza": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/gyoza-japanese-dumplings-potstickers/"
+ },
+ "tempura": {
+  "site": "Just One Cookbook",
+  "url": "https://www.justonecookbook.com/shrimp-tempura/"
+ },
+ "pad-thai": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/chicken-pad-thai/"
+ },
+ "tom-yum": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/tom-yum-soup-thai/"
+ },
+ "spring-rolls": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/spring-rolls/"
+ },
+ "dim-sum": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/siu-mai-shumai-steamed-dumplings/"
+ },
+ "sweet-sour-chicken": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/sweet-and-sour-chicken-stir-fry/"
+ },
+ "peking-duck": {
+  "site": "The Woks of Life",
+  "url": "https://thewoksoflife.com/easy-peking-duck-mandarin-pancakes/"
+ },
+ "pho": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/vietnamese-pho-recipe/"
+ },
+ "butter-chicken": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/butter-chicken/"
+ },
+ "chicken-curry": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/chicken-curry/"
+ },
+ "samosa": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/samosa-recipe/"
+ },
+ "stroganoff": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/beef-stroganoff/"
+ },
+ "ratatouille": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/ratatouille/"
+ },
+ "mushroom-soup": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/mushroom-soup/"
+ },
+ "beef-wellington": {
+  "site": "Delish",
+  "url": "https://www.delish.com/cooking/recipe-ideas/a58702/beef-wellington-recipe/"
+ },
+ "lobster": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/lobster-recipes-cooked-lobster-crayfish/"
+ },
+ "oysters": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/mignonette-sauce-for-oysters/"
+ },
+ "croissant": {
+  "site": "Sally's Baking",
+  "url": "https://sallysbakingaddiction.com/homemade-croissants/"
+ },
+ "pancakes": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/pancake-recipe/"
+ },
+ "waffles": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/waffles-recipe/"
+ },
+ "french-toast": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/french-toast/"
+ },
+ "omelette": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/omelette/"
+ },
+ "avocado-toast": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/avocado-toast-with-egg-3-ways/"
+ },
+ "acai": {
+  "site": "Eating Bird Food",
+  "url": "https://www.eatingbirdfood.com/acai-bowl/"
+ },
+ "bagel": {
+  "site": "Sally's Baking",
+  "url": "https://sallysbakingaddiction.com/homemade-bagels/"
+ },
+ "eggs-benedict": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/eggs-benedict/"
+ },
+ "knefeh": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/knafeh/"
+ },
+ "baklawa": {
+  "site": "Amira's Pantry",
+  "url": "https://amiraspantry.com/traditional-baklava-recipe/"
+ },
+ "maamoul": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/maamoul/"
+ },
+ "atayef": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/atayef/"
+ },
+ "riz-b-7alib": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/lebanese-rice-pudding/"
+ },
+ "sfouf": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/sfouf/"
+ },
+ "nammoura": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/namoura/"
+ },
+ "halawet-el-jeben": {
+  "site": "Zaatar & Zaytoun",
+  "url": "https://zaatarandzaytoun.com/halawet-jibin/"
+ },
+ "znoud-el-sit": {
+  "site": "Zaatar & Zaytoun",
+  "url": "https://zaatarandzaytoun.com/znoud-el-sit-lebanese-ladies-fingers/"
+ },
+ "meghli": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/meghli/"
+ },
+ "mouhalabieh": {
+  "site": "Amira's Pantry",
+  "url": "https://amiraspantry.com/mahalabia-milk-pudding/"
+ },
+ "awwamat": {
+  "site": "Amira's Pantry",
+  "url": "https://amiraspantry.com/sweet-dough-balls-lokaymat/"
+ },
+ "karabij": {
+  "site": "Anissa's Kitchen",
+  "url": "https://anissas.com/karabij-halab-or-aleppo-cookies/"
+ },
+ "barazek": {
+  "site": "Amira's Pantry",
+  "url": "https://amiraspantry.com/syrian-barazek-cookies/"
+ },
+ "ghraybeh": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/ghraybeh/"
+ },
+ "osmalieh": {
+  "site": "Zaatar & Zaytoun",
+  "url": "https://zaatarandzaytoun.com/osmalia/"
+ },
+ "luqaimat": {
+  "site": "Amira's Pantry",
+  "url": "https://amiraspantry.com/sweet-dough-balls-lokaymat/"
+ },
+ "fruit-salad": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/lebanese-fruit-cocktail/"
+ },
+ "cheesecake": {
+  "site": "Sally's Baking",
+  "url": "https://sallysbakingaddiction.com/classic-cheesecake/"
+ },
+ "brownie": {
+  "site": "Sally's Baking",
+  "url": "https://sallysbakingaddiction.com/chewy-fudgy-frosted-brownies/"
+ },
+ "tiramisu": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/easy-tiramisu/"
+ },
+ "ice-cream": {
+  "site": "Love and Lemons",
+  "url": "https://www.loveandlemons.com/homemade-ice-cream-recipe/"
+ },
+ "macarons": {
+  "site": "Sally's Baking",
+  "url": "https://sallysbakingaddiction.com/french-macarons/"
+ },
+ "apple-pie": {
+  "site": "Sally's Baking",
+  "url": "https://sallysbakingaddiction.com/apple-pie-recipe/"
+ },
+ "donuts": {
+  "site": "Sally's Baking",
+  "url": "https://sallysbakingaddiction.com/how-to-make-homemade-glazed-doughnuts/"
+ },
+ "churros": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/spanish-churros-recipe/"
+ },
+ "creme-brulee": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/creme-brulee/"
+ },
+ "crepe": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/crepes/"
+ },
+ "eclair": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/eclairs/"
+ },
+ "souffle-pancake": {
+  "site": "Just One Cookbook",
+  "url": "https://www.justonecookbook.com/souffle-pancake/"
+ },
+ "freekeh-lahme": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/freekeh-chicken/"
+ },
+ "shawarma-box": {
+  "site": "The Mediterranean Dish",
+  "url": "https://www.themediterraneandish.com/chicken-shawarma-salad-bowls/"
+ },
+ "tawouk-wrap": {
+  "site": "The Mediterranean Dish",
+  "url": "https://www.themediterraneandish.com/shish-tawook/"
+ },
+ "chicken-veg-box": {
+  "site": "The Mediterranean Dish",
+  "url": "https://www.themediterraneandish.com/mediterranean-grilled-chicken-kabobs-tahini-sauce/"
+ },
+ "chickpea-feta-box": {
+  "site": "Maureen Abood",
+  "url": "https://maureenabood.com/chickpea-and-feta-picnic-salad/"
+ },
+ "lentil-salad": {
+  "site": "The Mediterranean Dish",
+  "url": "https://www.themediterraneandish.com/french-lentil-salad-recipe/"
+ },
+ "burghul-banadoura": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/bulgur-pilaf/"
+ },
+ "couscous-salad": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/couscous-salad/"
+ },
+ "pesto-pasta-salad": {
+  "site": "Well Plated",
+  "url": "https://www.wellplated.com/pesto-pasta-salad/"
+ },
+ "turkey-sandwich": {
+  "site": "Fit Foodie Finds",
+  "url": "https://fitfoodiefinds.com/turkey-sandwich-recipe/"
+ },
+ "chili": {
+  "site": "Budget Bytes",
+  "url": "https://www.budgetbytes.com/turkey-chili/"
+ },
+ "chicken-fried-rice": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/chicken-fried-rice/"
+ },
+ "cobb-salad": {
+  "site": "Budget Bytes",
+  "url": "https://www.budgetbytes.com/cobb-salad/"
+ },
+ "poke-bowl": {
+  "site": "Eating Bird Food",
+  "url": "https://www.eatingbirdfood.com/poke-bowl/"
+ },
+ "burrito-bowl": {
+  "site": "Eating Bird Food",
+  "url": "https://www.eatingbirdfood.com/chicken-burrito-bowl/"
+ },
+ "stuffed-peppers": {
+  "site": "Skinnytaste",
+  "url": "https://www.skinnytaste.com/turkey-stuffed-peppers-45-pts/"
+ },
+ "red-rice-chicken": {
+  "site": "Skinnytaste",
+  "url": "https://www.skinnytaste.com/one-pot-chicken-tikka-and-rice/"
+ },
+ "yellow-dal": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/dal-indian-lentil-curry/"
+ },
+ "noodle-salad": {
+  "site": "The Mediterranean Dish",
+  "url": "https://www.themediterraneandish.com/cold-noodle-salad/"
+ },
+ "sweet-potato-bowl": {
+  "site": "Eating Bird Food",
+  "url": "https://www.eatingbirdfood.com/roasted-sweet-potato-salad/"
+ },
+ "bazella": {
+  "site": "Hungry Paprikas",
+  "url": "https://www.hungrypaprikas.com/bazella/"
+ },
+ "chicken-pomegranate-salad": {
+  "site": "The Mediterranean Dish",
+  "url": "https://www.themediterraneandish.com/chicken-arugula-salad-with-ginger-pomegranate-dressing/"
+ },
+ "tuna-avocado-salad": {
+  "site": "Fit Foodie Finds",
+  "url": "https://fitfoodiefinds.com/avocado-tuna-salad/"
+ },
+ "overnight-oats": {
+  "site": "Eating Bird Food",
+  "url": "https://www.eatingbirdfood.com/apple-pie-overnight-oats/"
+ },
+ "chicken-power-bowl": {
+  "site": "Eating Bird Food",
+  "url": "https://www.eatingbirdfood.com/grilled-chicken-quinoa-bowls/"
+ },
+ "protein-omelette": {
+  "site": "Eating Bird Food",
+  "url": "https://www.eatingbirdfood.com/egg-white-omelette/"
+ },
+ "greek-yogurt-bowl": {
+  "site": "Eating Bird Food",
+  "url": "https://www.eatingbirdfood.com/blueberry-peach-greek-yogurt-bowl/"
+ },
+ "protein-pancakes": {
+  "site": "Eating Bird Food",
+  "url": "https://www.eatingbirdfood.com/cottage-cheese-protein-pancakes/"
+ },
+ "lettuce-wraps": {
+  "site": "Skinnytaste",
+  "url": "https://www.skinnytaste.com/asian-chicken-lettuce-wraps/"
+ },
+ "garlic-shrimp": {
+  "site": "Skinnytaste",
+  "url": "https://www.skinnytaste.com/garlic-shrimp/"
+ },
+ "beef-broccoli": {
+  "site": "Skinnytaste",
+  "url": "https://www.skinnytaste.com/broccoli-beef/"
+ },
+ "cottage-bowl": {
+  "site": "Skinnytaste",
+  "url": "https://www.skinnytaste.com/greek-cottage-cheese-bowl/"
+ },
+ "tilapia-kezbara": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/chilli-lime-fish/"
+ },
+ "protein-shake": {
+  "site": "Eating Bird Food",
+  "url": "https://www.eatingbirdfood.com/chocolate-protein-shake/"
+ },
+ "steak-salad": {
+  "site": "Well Plated",
+  "url": "https://www.wellplated.com/grilled-steak-salad/"
+ },
+ "tofu-bowl": {
+  "site": "Eating Bird Food",
+  "url": "https://www.eatingbirdfood.com/tofu-stir-fry/"
+ },
+ "turkey-zoodles": {
+  "site": "Eating Bird Food",
+  "url": "https://www.eatingbirdfood.com/turkey-bolognese/"
+ },
+ "chia-pudding": {
+  "site": "Eating Bird Food",
+  "url": "https://www.eatingbirdfood.com/protein-chia-pudding/"
+ },
+ "teriyaki-chicken": {
+  "site": "Eating Bird Food",
+  "url": "https://www.eatingbirdfood.com/teriyaki-chicken/"
+ },
+ "egg-rocca-salad": {
+  "site": "Skinnytaste",
+  "url": "https://www.skinnytaste.com/arugula-salad/"
+ },
+ "chicken-sweet-potato": {
+  "site": "Well Plated",
+  "url": "https://www.wellplated.com/sheet-pan-chicken-sweet-potatoes-apples-brussels-sprouts/"
+ },
+ "shrimp-slaw": {
+  "site": "Skinnytaste",
+  "url": "https://www.skinnytaste.com/spicy-thai-shrimp-salad/"
+ },
+ "chicken-corn-stew": {
+  "site": "Well Plated",
+  "url": "https://www.wellplated.com/chicken-tortilla-soup/"
+ }
+}

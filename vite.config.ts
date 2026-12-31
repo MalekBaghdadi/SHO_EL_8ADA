@@ -15,9 +15,9 @@ export default defineConfig({
       manifest: {
         name: "Sho El 8ada",
         short_name: "Sho el 8ada",
-        description: "Can't decide what to eat? Swipe through dishes or let it decide for you.",
-        theme_color: "#ec8a1e",
-        background_color: "#fbf5ec",
+        description: "Can't decide what to eat? Swipe, let it decide, or plan your work lunches for the week.",
+        theme_color: "#f2a12d",
+        background_color: "#f8f1e5",
         display: "standalone",
         start_url: base,
         scope: base,
@@ -34,7 +34,8 @@ export default defineConfig({
           {
             urlPattern: ({ url }) => url.pathname.includes("/photos/"),
             handler: "CacheFirst",
-            options: { cacheName: "photos", expiration: { maxEntries: 200 } },
+            // Photos are cached for good, so change this name when replacing existing ones.
+            options: { cacheName: "photos-v3", expiration: { maxEntries: 300 } },
           },
         ],
       },

@@ -1,31 +1,63 @@
+import { useState } from "react";
 import { dishById, dishes } from "../data/dishes";
 import { allCredits } from "../lib/photos";
+import { GYM_MAX_KCAL, GYM_MIN_PROTEIN } from "../lib/recipes";
+import type { Theme } from "../lib/theme";
 import Sheet from "./Sheet";
 
-export default function About({ open, onClose, onResetTaste }: { open: boolean; onClose: () => void; onResetTaste: () => void }) {
-  return (
-    <Sheet open={open} onClose={onClose} title="Sho el 8ada?">
-      <div className="about">
-        <p>
-          The daily question, answered. Set a few filters if you want, then swipe: <b>right</b> if it sounds good, <b>left</b> to skip. Or hit{" "}
-          <b>Decide</b> and let the app choose from {dishes.length} dishes.
-        </p>
-        <p>
-          It learns as you go. Skips and picks quietly shift what comes up next, favorites appear more often, and things you had recently take a short
-          break.
-        </p>
-        <p>Everything stays on this device. No account, no tracking.</p>
-        <p>
-          <button className="text-btn" onClick={onResetTaste}>
-            Reset what it learned about my taste
-          </button>
-        </p>
+interface Props {
+  open: boolean;
+  onClose: () => void;
+  theme: Theme;
+  onTheme: (t: Theme) => void;
+  onResetTaste: () => void;
+}
 
-        <div className="section-label">Photo credits</div>
-        <p style={{ fontSize: 13 }}>
-          Photos come from Wikimedia Commons and Openverse under free licenses. Thank you to the photographers:
+const THEMES: { value: Theme; label: string }[] = [
+  { value: "auto", label: "Like my phone" },
+  { value: "light", label: "Light" },
+  { value: "dark", label: "Dark" },
+];
+
+export default function About({ open, onClose, theme, onTheme, onResetTaste }: Props) {
+  const [reset, setReset] = useState(false);
+  return (
+    <Sheet open={open} onClose={onClose} title="About and settings">
+      <div className="about">
+        <h3>Colors</h3>
+        <div className="segmented" role="group" aria-label="Colors">
+          {THEMES.map((t) => (
+            <button key={t.value} aria-pressed={theme === t.value} onClick={() => onTheme(t.value)}>
+              {t.label}
+            </button>
+          ))}
+        </div>
+
+        <h3>How it works</h3>
+        <p>
+          Swipe <b>right</b> on a dish that sounds good and <b>left</b> to skip, or let the app decide. It has {dishes.length} dishes, and it slowly learns what you
+          like.
         </p>
-        <ul className="credits-list">
+        <p>
+          <b>Work lunch</b> shows dishes that travel well, with how long they keep and whether they need a microwave. <b>Gym</b> shows meals with at least{" "}
+          {GYM_MIN_PROTEIN} g of protein and no more than {GYM_MAX_KCAL} kcal.
+        </p>
+        <p>Calories and protein are estimates for one serving, worked out from each recipe's ingredients with USDA food data. Brands and portions will change them.</p>
+        <p>Everything stays on this device. There is no account and no tracking.</p>
+        <button
+          className="btn"
+          disabled={reset}
+          onClick={() => {
+            onResetTaste();
+            setReset(true);
+          }}
+        >
+          {reset ? "Forgotten" : "Forget what it learned about my taste"}
+        </button>
+
+        <h3>Photo credits</h3>
+        <p>From Wikimedia Commons, Openverse, USDA MyPlate and StockSnap, under free licenses. Some are cropped. Thank you to everyone who shared them.</p>
+        <ul className="credits">
           {allCredits().map(([id, c]) => (
             <li key={id}>
               {dishById.get(id)?.name}:{" "}

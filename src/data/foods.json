@@ -1,0 +1,542 @@
+{
+ "chicken-breast": {
+  "label": "Chicken breast",
+  "aisle": "meat"
+ },
+ "chicken-thigh": {
+  "label": "Chicken thighs, skinless",
+  "aisle": "meat"
+ },
+ "beef-lean": {
+  "label": "Lean minced beef",
+  "aisle": "meat"
+ },
+ "turkey-mince": {
+  "label": "Lean minced turkey",
+  "aisle": "meat"
+ },
+ "deli-turkey": {
+  "label": "Sliced turkey breast",
+  "aisle": "meat"
+ },
+ "roast-turkey": {
+  "label": "Cooked turkey or chicken breast",
+  "aisle": "meat"
+ },
+ "flank-steak": {
+  "label": "Lean steak, for strips",
+  "aisle": "meat"
+ },
+ "sirloin": {
+  "label": "Lean steak",
+  "aisle": "meat"
+ },
+ "beef-stew": {
+  "label": "Lean stewing beef",
+  "aisle": "meat"
+ },
+ "tuna-can": {
+  "label": "Tuna in water",
+  "aisle": "pantry",
+  "each": 120,
+  "unit": "can"
+ },
+ "salmon": {
+  "label": "Salmon fillet",
+  "aisle": "fish"
+ },
+ "tilapia": {
+  "label": "White fish fillets",
+  "aisle": "fish"
+ },
+ "shrimp": {
+  "label": "Peeled shrimp",
+  "aisle": "fish"
+ },
+ "egg": {
+  "label": "Eggs",
+  "aisle": "dairy",
+  "each": 50,
+  "unit": ""
+ },
+ "egg-white": {
+  "label": "Egg whites",
+  "aisle": "dairy"
+ },
+ "tofu": {
+  "label": "Firm tofu",
+  "aisle": "produce"
+ },
+ "greek-yogurt-0": {
+  "label": "Fat-free Greek yogurt",
+  "aisle": "dairy"
+ },
+ "greek-yogurt-2": {
+  "label": "Low-fat Greek yogurt",
+  "aisle": "dairy"
+ },
+ "yogurt-low": {
+  "label": "Low-fat yogurt",
+  "aisle": "dairy"
+ },
+ "cottage": {
+  "label": "Low-fat cottage cheese",
+  "aisle": "dairy"
+ },
+ "feta": {
+  "label": "Feta",
+  "aisle": "dairy"
+ },
+ "mozzarella": {
+  "label": "Mozzarella",
+  "aisle": "dairy"
+ },
+ "parmesan": {
+  "label": "Parmesan",
+  "aisle": "dairy"
+ },
+ "milk-1": {
+  "label": "Low-fat milk",
+  "aisle": "dairy"
+ },
+ "butter": {
+  "label": "Butter",
+  "aisle": "dairy"
+ },
+ "rice": {
+  "label": "Rice",
+  "aisle": "pantry"
+ },
+ "brown-rice": {
+  "label": "Brown rice",
+  "aisle": "pantry"
+ },
+ "bulgur": {
+  "label": "Burghul or freekeh",
+  "aisle": "pantry"
+ },
+ "quinoa": {
+  "label": "Quinoa",
+  "aisle": "pantry"
+ },
+ "couscous": {
+  "label": "Couscous",
+  "aisle": "pantry"
+ },
+ "pasta": {
+  "label": "Short pasta",
+  "aisle": "pantry"
+ },
+ "rice-noodles": {
+  "label": "Rice noodles",
+  "aisle": "pantry"
+ },
+ "oats": {
+  "label": "Oats",
+  "aisle": "pantry"
+ },
+ "ww-bread": {
+  "label": "Whole-wheat bread",
+  "aisle": "bakery",
+  "each": 40,
+  "unit": "slice"
+ },
+ "pita": {
+  "label": "Flatbread or naan",
+  "aisle": "bakery",
+  "each": 60,
+  "unit": ""
+ },
+ "ww-pita": {
+  "label": "Whole-wheat pita",
+  "aisle": "bakery",
+  "each": 60,
+  "unit": ""
+ },
+ "tortilla": {
+  "label": "Large tortillas or marqouq",
+  "aisle": "bakery",
+  "each": 65,
+  "unit": ""
+ },
+ "chickpeas": {
+  "label": "Chickpeas, canned",
+  "aisle": "pantry",
+  "each": 240,
+  "unit": "can"
+ },
+ "black-beans": {
+  "label": "Black beans, canned",
+  "aisle": "pantry",
+  "each": 250,
+  "unit": "can"
+ },
+ "kidney-beans": {
+  "label": "Red beans, canned",
+  "aisle": "pantry",
+  "each": 250,
+  "unit": "can"
+ },
+ "white-beans": {
+  "label": "White beans, canned",
+  "aisle": "pantry",
+  "each": 250,
+  "unit": "can"
+ },
+ "lentils": {
+  "label": "Brown lentils",
+  "aisle": "pantry"
+ },
+ "red-lentils": {
+  "label": "Red lentils",
+  "aisle": "pantry"
+ },
+ "peas": {
+  "label": "Frozen peas",
+  "aisle": "frozen"
+ },
+ "edamame": {
+  "label": "Frozen edamame",
+  "aisle": "frozen"
+ },
+ "olive-oil": {
+  "label": "Olive oil",
+  "aisle": "pantry",
+  "each": 13.5,
+  "unit": "tbsp"
+ },
+ "sesame-oil": {
+  "label": "Sesame oil",
+  "aisle": "pantry",
+  "each": 13.5,
+  "unit": "tbsp"
+ },
+ "tahini": {
+  "label": "Tahini",
+  "aisle": "pantry",
+  "each": 15,
+  "unit": "tbsp"
+ },
+ "hummus": {
+  "label": "Hummus",
+  "aisle": "dairy"
+ },
+ "peanut-butter": {
+  "label": "Peanut butter",
+  "aisle": "pantry",
+  "each": 16,
+  "unit": "tbsp"
+ },
+ "almonds": {
+  "label": "Almonds",
+  "aisle": "pantry"
+ },
+ "walnuts": {
+  "label": "Walnuts",
+  "aisle": "pantry"
+ },
+ "pine-nuts": {
+  "label": "Pine nuts",
+  "aisle": "pantry"
+ },
+ "peanuts": {
+  "label": "Peanuts",
+  "aisle": "pantry"
+ },
+ "sesame": {
+  "label": "Sesame seeds",
+  "aisle": "pantry"
+ },
+ "chia": {
+  "label": "Chia seeds",
+  "aisle": "pantry"
+ },
+ "honey": {
+  "label": "Honey",
+  "aisle": "pantry",
+  "each": 21,
+  "unit": "tbsp"
+ },
+ "maple": {
+  "label": "Maple syrup",
+  "aisle": "pantry",
+  "each": 20,
+  "unit": "tbsp"
+ },
+ "cornstarch": {
+  "label": "Cornstarch",
+  "aisle": "pantry",
+  "each": 8,
+  "unit": "tbsp"
+ },
+ "molasses": {
+  "label": "Pomegranate molasses",
+  "aisle": "pantry",
+  "each": 20,
+  "unit": "tbsp"
+ },
+ "whey": {
+  "label": "Whey protein",
+  "aisle": "pantry"
+ },
+ "cocoa": {
+  "label": "Cocoa powder",
+  "aisle": "pantry"
+ },
+ "soy-sauce": {
+  "label": "Soy sauce",
+  "aisle": "pantry",
+  "each": 16,
+  "unit": "tbsp"
+ },
+ "salsa": {
+  "label": "Tomato salsa",
+  "aisle": "pantry"
+ },
+ "mustard": {
+  "label": "Mustard",
+  "aisle": "pantry",
+  "each": 5,
+  "unit": "tsp"
+ },
+ "tomato-paste": {
+  "label": "Tomato paste",
+  "aisle": "pantry",
+  "each": 16,
+  "unit": "tbsp"
+ },
+ "crushed-tomatoes": {
+  "label": "Crushed tomatoes, canned",
+  "aisle": "pantry",
+  "each": 400,
+  "unit": "can"
+ },
+ "pesto": {
+  "label": "Basil pesto",
+  "aisle": "pantry"
+ },
+ "balsamic": {
+  "label": "Balsamic vinegar",
+  "aisle": "pantry",
+  "each": 16,
+  "unit": "tbsp"
+ },
+ "granola": {
+  "label": "Granola",
+  "aisle": "pantry"
+ },
+ "olives": {
+  "label": "Black olives",
+  "aisle": "pantry"
+ },
+ "pickles": {
+  "label": "Pickles",
+  "aisle": "pantry"
+ },
+ "corn-can": {
+  "label": "Sweetcorn, canned",
+  "aisle": "pantry"
+ },
+ "tomato": {
+  "label": "Tomatoes",
+  "aisle": "produce",
+  "each": 120,
+  "unit": ""
+ },
+ "cucumber": {
+  "label": "Small cucumbers",
+  "aisle": "produce",
+  "each": 100,
+  "unit": ""
+ },
+ "romaine": {
+  "label": "Lettuce",
+  "aisle": "produce"
+ },
+ "red-cabbage": {
+  "label": "Red cabbage",
+  "aisle": "produce"
+ },
+ "cabbage": {
+  "label": "White cabbage",
+  "aisle": "produce"
+ },
+ "carrot": {
+  "label": "Carrots",
+  "aisle": "produce",
+  "each": 75,
+  "unit": ""
+ },
+ "onion": {
+  "label": "Onions",
+  "aisle": "produce",
+  "each": 150,
+  "unit": ""
+ },
+ "scallion": {
+  "label": "Green onions",
+  "aisle": "produce"
+ },
+ "red-pepper": {
+  "label": "Red peppers",
+  "aisle": "produce",
+  "each": 150,
+  "unit": ""
+ },
+ "green-pepper": {
+  "label": "Green peppers",
+  "aisle": "produce",
+  "each": 120,
+  "unit": ""
+ },
+ "broccoli": {
+  "label": "Broccoli",
+  "aisle": "produce"
+ },
+ "cauliflower": {
+  "label": "Cauliflower",
+  "aisle": "produce"
+ },
+ "spinach": {
+  "label": "Baby spinach or ba2leh",
+  "aisle": "produce"
+ },
+ "kale": {
+  "label": "Kale",
+  "aisle": "produce"
+ },
+ "zucchini": {
+  "label": "Zucchini",
+  "aisle": "produce",
+  "each": 200,
+  "unit": ""
+ },
+ "eggplant": {
+  "label": "Eggplant",
+  "aisle": "produce",
+  "each": 300,
+  "unit": ""
+ },
+ "mushrooms": {
+  "label": "Mushrooms",
+  "aisle": "produce"
+ },
+ "asparagus": {
+  "label": "Asparagus or green beans",
+  "aisle": "produce"
+ },
+ "green-beans": {
+  "label": "Green beans",
+  "aisle": "produce"
+ },
+ "potato": {
+  "label": "Potatoes",
+  "aisle": "produce"
+ },
+ "sweet-potato": {
+  "label": "Sweet potatoes",
+  "aisle": "produce"
+ },
+ "avocado": {
+  "label": "Avocados",
+  "aisle": "produce",
+  "each": 150,
+  "unit": ""
+ },
+ "parsley": {
+  "label": "Parsley",
+  "aisle": "produce"
+ },
+ "coriander": {
+  "label": "Fresh coriander",
+  "aisle": "produce"
+ },
+ "mint": {
+  "label": "Fresh mint",
+  "aisle": "produce"
+ },
+ "garlic": {
+  "label": "Garlic",
+  "aisle": "produce",
+  "each": 3,
+  "unit": "clove"
+ },
+ "ginger": {
+  "label": "Fresh ginger",
+  "aisle": "produce"
+ },
+ "lemon-juice": {
+  "label": "Lemons",
+  "aisle": "produce",
+  "each": 45,
+  "unit": ""
+ },
+ "lime-juice": {
+  "label": "Limes",
+  "aisle": "produce",
+  "each": 30,
+  "unit": ""
+ },
+ "banana": {
+  "label": "Bananas",
+  "aisle": "produce",
+  "each": 120,
+  "unit": ""
+ },
+ "blueberries": {
+  "label": "Blueberries",
+  "aisle": "produce"
+ },
+ "strawberries": {
+  "label": "Strawberries",
+  "aisle": "produce"
+ },
+ "apple": {
+  "label": "Apples",
+  "aisle": "produce",
+  "each": 180,
+  "unit": ""
+ },
+ "mango": {
+  "label": "Mango",
+  "aisle": "produce",
+  "each": 250,
+  "unit": ""
+ },
+ "pomegranate": {
+  "label": "Pomegranate",
+  "aisle": "produce",
+  "each": 150,
+  "unit": ""
+ },
+ "chili-pepper": {
+  "label": "Fresh chili",
+  "aisle": "produce",
+  "each": 10,
+  "unit": ""
+ },
+ "celery": {
+  "label": "Celery",
+  "aisle": "produce"
+ },
+ "beet": {
+  "label": "Cooked beetroot",
+  "aisle": "produce"
+ },
+ "arugula": {
+  "label": "Rocca",
+  "aisle": "produce"
+ },
+ "oil": {
+  "label": "Vegetable oil",
+  "aisle": "pantry",
+  "each": 13.5,
+  "unit": "tbsp"
+ },
+ "capers": {
+  "label": "Capers",
+  "aisle": "pantry",
+  "each": 9,
+  "unit": "tbsp"
+ }
+}

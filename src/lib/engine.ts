@@ -1,4 +1,5 @@
-import type { Dish, Filters, HistoryEntry } from "../types";
+import type { Dish, Filters, HistoryEntry, Quick } from "../types";
+import { isGymMeal, isWorkLunch, recipeOf } from "./recipes";
 
 /** Learned preferences: feature key ("mood:spicy", "protein:fish", "origin:Italian") → score. */
 export type Taste = Record<string, number>;
@@ -6,16 +7,38 @@ export type Taste = Record<string, number>;
 const DAY = 24 * 60 * 60 * 1000;
 const TASTE_LIMIT = 4;
 
+const QUICK: Record<Exclude<Quick, "breakfast">, (d: Dish) => boolean> = {
+  cold: (d) => {
+    const how = recipeOf(d.id)?.pack?.how;
+    return how === "cold" || how === "either";
+  },
+  fast: (d) => (recipeOf(d.id)?.minutes ?? Infinity) <= 25,
+  keeps: (d) => (recipeOf(d.id)?.pack?.days ?? 0) >= 3,
+  protein: (d) => (recipeOf(d.id)?.macros.protein ?? 0) >= 40,
+  lowcal: (d) => (recipeOf(d.id)?.macros.kcal ?? Infinity) <= 450,
+  pack: (d) => !!recipeOf(d.id)?.pack,
+};
+
 export function matches(d: Dish, f: Filters): boolean {
-  if (f.meal && !d.meals.includes(f.meal)) return false;
   if (f.protein.length && !d.protein.some((p) => f.protein.includes(p))) return false;
-  if (f.source && !d.source.includes(f.source)) return false;
-  if (f.moods.length && !d.moods.some((m) => f.moods.includes(m))) return false;
-  return true;
+
+  if (f.mode === "all") {
+    if (f.meal && !d.meals.includes(f.meal)) return false;
+    if (f.source && !d.source.includes(f.source)) return false;
+    if (f.moods.length && !d.moods.some((m) => f.moods.includes(m))) return false;
+    return true;
+  }
+
+  const breakfast = f.quick.includes("breakfast");
+  if (breakfast && !d.meals.includes("breakfast")) return false;
+  if (f.mode === "work" && !(breakfast ? recipeOf(d.id)?.pack : isWorkLunch(d))) return false;
+  if (f.mode === "gym" && !isGymMeal(d)) return false;
+  return f.quick.every((q) => q === "breakfast" || QUICK[q](d));
 }
 
 export function activeFilterCount(f: Filters): number {
-  return (f.meal ? 1 : 0) + f.protein.length + (f.source ? 1 : 0) + f.moods.length;
+  const shared = f.protein.length;
+  return f.mode === "all" ? shared + (f.meal ? 1 : 0) + (f.source ? 1 : 0) + f.moods.length : shared + f.quick.length;
 }
 
 const features = (d: Dish) => [
@@ -39,7 +62,7 @@ function weight(d: Dish, f: Filters, taste: Taste, favorites: Set<string>, recen
   const t = feats.reduce((s, k) => s + (taste[k] ?? 0), 0) / feats.length;
   let w = Math.exp(t * 0.6);
   // More selected moods matched → better fit.
-  if (f.moods.length) w *= 1 + 0.5 * d.moods.filter((m) => f.moods.includes(m)).length;
+  if (f.mode === "all" && f.moods.length) w *= 1 + 0.5 * d.moods.filter((m) => f.moods.includes(m)).length;
   if (favorites.has(d.id)) w *= 1.4;
   const last = recent.get(d.id);
   if (last !== undefined) {
@@ -49,11 +72,17 @@ function weight(d: Dish, f: Filters, taste: Taste, favorites: Set<string>, recen
   return w;
 }
 
+export interface Preferences {
+  taste: Taste;
+  favorites: string[];
+  history: HistoryEntry[];
+}
+
 /** Weighted random order (Efraimidis–Spirakis): heavier dishes tend to come first, but nothing is fixed. */
 export function buildDeck(
   dishes: Dish[],
   f: Filters,
-  opts: { taste: Taste; favorites: string[]; history: HistoryEntry[]; exclude: Set<string>; now?: number },
+  opts: Preferences & { exclude: Set<string>; now?: number },
 ): Dish[] {
   const now = opts.now ?? Date.now();
   const fav = new Set(opts.favorites);

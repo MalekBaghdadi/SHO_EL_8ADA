@@ -1,0 +1,4393 @@
+{
+ "freekeh-lahme": {
+  "serves": 4,
+  "minutes": 55,
+  "ingredients": [
+   {
+    "name": "freekeh, rinsed well",
+    "qty": 250,
+    "unit": "g",
+    "food": "bulgur",
+    "grams": 250
+   },
+   {
+    "name": "lean beef, in small cubes",
+    "qty": 450,
+    "unit": "g",
+    "food": "beef-stew",
+    "grams": 450
+   },
+   {
+    "name": "onion, chopped",
+    "qty": 1,
+    "food": "onion",
+    "grams": 150
+   },
+   {
+    "name": "frozen peas",
+    "qty": 200,
+    "unit": "g",
+    "food": "peas",
+    "grams": 200
+   },
+   {
+    "name": "olive oil",
+    "qty": 2,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 27
+   },
+   {
+    "name": "toasted almonds",
+    "qty": 30,
+    "unit": "g",
+    "food": "almonds",
+    "grams": 30
+   },
+   {
+    "name": "low-fat yogurt, to serve",
+    "qty": 200,
+    "unit": "g",
+    "food": "yogurt-low",
+    "grams": 200
+   },
+   {
+    "name": "7 spices",
+    "qty": 1,
+    "unit": "tsp"
+   },
+   {
+    "name": "salt and black pepper"
+   }
+  ],
+  "steps": [
+   "Brown the beef in the oil on high heat. Add the onion, 7 spices, salt and pepper and cook until soft.",
+   "Add 1 litre of water, cover and simmer 25 minutes, until the beef is tender.",
+   "Stir in the freekeh, cover and cook on low for 20 minutes. Add a splash of water if it dries out.",
+   "Add the peas for the last 5 minutes. Rest, fluff with a fork, and top with almonds. Serve with yogurt."
+  ],
+  "pack": {
+   "how": "heat",
+   "days": 3,
+   "tip": "Pack the yogurt in a small jar on the side."
+  },
+  "macros": {
+   "kcal": 550,
+   "protein": 39,
+   "carbs": 63,
+   "fat": 17,
+   "fiber": 12
+  }
+ },
+ "shawarma-box": {
+  "serves": 3,
+  "minutes": 30,
+  "ingredients": [
+   {
+    "name": "chicken breast, in thin strips",
+    "qty": 500,
+    "unit": "g",
+    "food": "chicken-breast",
+    "grams": 500
+   },
+   {
+    "name": "low-fat Greek yogurt",
+    "qty": 150,
+    "unit": "g",
+    "food": "greek-yogurt-2",
+    "grams": 150
+   },
+   {
+    "name": "olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 13.5
+   },
+   {
+    "name": "lemon juice",
+    "qty": 2,
+    "unit": "tbsp",
+    "food": "lemon-juice",
+    "grams": 30
+   },
+   {
+    "name": "garlic, crushed",
+    "qty": 2,
+    "unit": "cloves",
+    "food": "garlic",
+    "grams": 6
+   },
+   {
+    "name": "shawarma spice, or cumin, paprika, cinnamon and cardamom",
+    "qty": 1,
+    "unit": "tbsp"
+   },
+   {
+    "name": "whole-wheat pitas",
+    "qty": 3,
+    "unit": "small",
+    "food": "ww-pita",
+    "grams": 180
+   },
+   {
+    "name": "pickles and pickled turnip",
+    "qty": 150,
+    "unit": "g",
+    "food": "pickles",
+    "grams": 150
+   },
+   {
+    "name": "cabbage, shredded",
+    "qty": 150,
+    "unit": "g",
+    "food": "cabbage",
+    "grams": 150
+   },
+   {
+    "name": "tomato, sliced",
+    "qty": 1,
+    "food": "tomato",
+    "grams": 120
+   },
+   {
+    "name": "salt"
+   }
+  ],
+  "steps": [
+   "Mix half the yogurt with the oil, half the lemon, half the garlic, the spice and salt. Coat the chicken. Ten minutes is enough, overnight is better.",
+   "Cook the chicken in a very hot pan for 6 to 8 minutes, without crowding, until browned and cooked through.",
+   "Stir the rest of the yogurt, lemon and garlic together for a light garlic sauce.",
+   "Box the chicken with cabbage, tomato and pickles. Pack the sauce and pita separately."
+  ],
+  "pack": {
+   "how": "either",
+   "days": 3,
+   "tip": "Keep the pita and pickles apart so the bread stays soft."
+  },
+  "macros": {
+   "kcal": 460,
+   "protein": 50,
+   "carbs": 43,
+   "fat": 11,
+   "fiber": 6
+  }
+ },
+ "tawouk-wrap": {
+  "serves": 2,
+  "minutes": 25,
+  "ingredients": [
+   {
+    "name": "chicken breast, in cubes",
+    "qty": 300,
+    "unit": "g",
+    "food": "chicken-breast",
+    "grams": 300
+   },
+   {
+    "name": "low-fat Greek yogurt",
+    "qty": 80,
+    "unit": "g",
+    "food": "greek-yogurt-2",
+    "grams": 80
+   },
+   {
+    "name": "tomato paste",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "tomato-paste",
+    "grams": 16
+   },
+   {
+    "name": "olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 13.5
+   },
+   {
+    "name": "lemon juice",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "lemon-juice",
+    "grams": 15
+   },
+   {
+    "name": "garlic, crushed",
+    "qty": 2,
+    "unit": "cloves",
+    "food": "garlic",
+    "grams": 6
+   },
+   {
+    "name": "flour tortillas or marqouq",
+    "qty": 2,
+    "unit": "large",
+    "food": "tortilla",
+    "grams": 130
+   },
+   {
+    "name": "cabbage, shredded",
+    "qty": 100,
+    "unit": "g",
+    "food": "cabbage",
+    "grams": 100
+   },
+   {
+    "name": "tomato, sliced",
+    "qty": 1,
+    "food": "tomato",
+    "grams": 120
+   },
+   {
+    "name": "pickles",
+    "qty": 40,
+    "unit": "g",
+    "food": "pickles",
+    "grams": 40
+   },
+   {
+    "name": "paprika, salt and black pepper"
+   }
+  ],
+  "steps": [
+   "Mix the tomato paste, oil, lemon, half the garlic, half the yogurt, paprika, salt and pepper. Stir in the chicken.",
+   "Cook in a hot pan for 8 minutes, turning, until golden and cooked through. Let it cool a little.",
+   "Mix the remaining yogurt and garlic with a pinch of salt and spread it on the tortillas.",
+   "Fill with chicken, cabbage, tomato and pickles. Roll tightly, then toast the seam side in the dry pan."
+  ],
+  "pack": {
+   "how": "either",
+   "days": 2,
+   "tip": "Wrap tightly in foil. It warms up well in a sandwich press."
+  },
+  "macros": {
+   "kcal": 500,
+   "protein": 45,
+   "carbs": 42,
+   "fat": 17,
+   "fiber": 4
+  }
+ },
+ "chicken-veg-box": {
+  "serves": 4,
+  "minutes": 40,
+  "ingredients": [
+   {
+    "name": "skinless chicken thighs or drumsticks, boned weight",
+    "qty": 800,
+    "unit": "g",
+    "food": "chicken-thigh",
+    "grams": 800
+   },
+   {
+    "name": "zucchini, in thick slices",
+    "qty": 2,
+    "food": "zucchini",
+    "grams": 400
+   },
+   {
+    "name": "red peppers, in wide strips",
+    "qty": 2,
+    "food": "red-pepper",
+    "grams": 300
+   },
+   {
+    "name": "red onion, in wedges",
+    "qty": 1,
+    "food": "onion",
+    "grams": 150
+   },
+   {
+    "name": "olive oil",
+    "qty": 3,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 40
+   },
+   {
+    "name": "lemon juice",
+    "qty": 3,
+    "unit": "tbsp",
+    "food": "lemon-juice",
+    "grams": 45
+   },
+   {
+    "name": "garlic, crushed",
+    "qty": 3,
+    "unit": "cloves",
+    "food": "garlic",
+    "grams": 9
+   },
+   {
+    "name": "dried oregano or za3tar",
+    "qty": 1,
+    "unit": "tbsp"
+   },
+   {
+    "name": "salt and black pepper"
+   }
+  ],
+  "steps": [
+   "Heat the oven to 220 °C, with the grill on if it has one.",
+   "Mix the oil, lemon, garlic, oregano, salt and pepper. Use half to coat the chicken and half for the vegetables.",
+   "Spread everything on a large tray in one layer. Roast 25 to 30 minutes, until the chicken is cooked through and the edges are dark.",
+   "Cool, then divide into four boxes with the juices spooned over."
+  ],
+  "pack": {
+   "how": "either",
+   "days": 4,
+   "tip": "One tray fills four boxes. Dress with lemon when you eat."
+  },
+  "macros": {
+   "kcal": 390,
+   "protein": 42,
+   "carbs": 13,
+   "fat": 19,
+   "fiber": 3
+  }
+ },
+ "chickpea-feta-box": {
+  "serves": 2,
+  "minutes": 10,
+  "ingredients": [
+   {
+    "name": "chickpeas, drained (240 g)",
+    "qty": 1,
+    "unit": "can",
+    "food": "chickpeas",
+    "grams": 240
+   },
+   {
+    "name": "feta, in cubes",
+    "qty": 100,
+    "unit": "g",
+    "food": "feta",
+    "grams": 100
+   },
+   {
+    "name": "small cucumbers, chopped",
+    "qty": 2,
+    "food": "cucumber",
+    "grams": 200
+   },
+   {
+    "name": "cherry tomatoes, halved",
+    "qty": 150,
+    "unit": "g",
+    "food": "tomato",
+    "grams": 150
+   },
+   {
+    "name": "baby spinach or ba2leh",
+    "qty": 80,
+    "unit": "g",
+    "food": "spinach",
+    "grams": 80
+   },
+   {
+    "name": "parsley, chopped",
+    "qty": 20,
+    "unit": "g",
+    "food": "parsley",
+    "grams": 20
+   },
+   {
+    "name": "olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 13.5
+   },
+   {
+    "name": "lemon juice",
+    "qty": 2,
+    "unit": "tbsp",
+    "food": "lemon-juice",
+    "grams": 30
+   },
+   {
+    "name": "sumac, salt and black pepper"
+   }
+  ],
+  "steps": [
+   "Rinse and drain the chickpeas.",
+   "Put the spinach in two boxes. Add the chickpeas, cucumber, tomatoes, feta and parsley in sections.",
+   "Shake the oil, lemon, sumac, salt and pepper in a small jar. Dress just before eating."
+  ],
+  "pack": {
+   "how": "cold",
+   "days": 3,
+   "tip": "Lemon and oil go in a small jar. Shake and pour at lunch."
+  },
+  "macros": {
+   "kcal": 400,
+   "protein": 18,
+   "carbs": 39,
+   "fat": 21,
+   "fiber": 10
+  }
+ },
+ "lentil-salad": {
+  "serves": 4,
+  "minutes": 35,
+  "ingredients": [
+   {
+    "name": "brown or green lentils",
+    "qty": 250,
+    "unit": "g",
+    "food": "lentils",
+    "grams": 250
+   },
+   {
+    "name": "red pepper, finely chopped",
+    "qty": 1,
+    "food": "red-pepper",
+    "grams": 150
+   },
+   {
+    "name": "small cucumbers, finely chopped",
+    "qty": 2,
+    "food": "cucumber",
+    "grams": 200
+   },
+   {
+    "name": "tomatoes, finely chopped",
+    "qty": 2,
+    "food": "tomato",
+    "grams": 240
+   },
+   {
+    "name": "small red onion, finely chopped",
+    "qty": 1,
+    "food": "onion",
+    "grams": 80
+   },
+   {
+    "name": "parsley, chopped",
+    "qty": 40,
+    "unit": "g",
+    "food": "parsley",
+    "grams": 40
+   },
+   {
+    "name": "olive oil",
+    "qty": 3,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 40
+   },
+   {
+    "name": "lemon juice",
+    "qty": 4,
+    "unit": "tbsp",
+    "food": "lemon-juice",
+    "grams": 60
+   },
+   {
+    "name": "pomegranate molasses",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "molasses",
+    "grams": 20
+   },
+   {
+    "name": "cumin and salt"
+   }
+  ],
+  "steps": [
+   "Boil the lentils in plenty of water for 20 to 25 minutes, until tender but still whole. Drain and cool.",
+   "Mix the oil, lemon, pomegranate molasses, cumin and salt in a large bowl.",
+   "Add the lentils and all the vegetables, toss, and taste for lemon and salt."
+  ],
+  "pack": {
+   "how": "cold",
+   "days": 4,
+   "tip": "Tastes better the next day."
+  },
+  "macros": {
+   "kcal": 370,
+   "protein": 17,
+   "carbs": 53,
+   "fat": 11,
+   "fiber": 9
+  }
+ },
+ "burghul-banadoura": {
+  "serves": 4,
+  "minutes": 30,
+  "ingredients": [
+   {
+    "name": "coarse burghul, rinsed",
+    "qty": 250,
+    "unit": "g",
+    "food": "bulgur",
+    "grams": 250
+   },
+   {
+    "name": "chickpeas, drained (240 g)",
+    "qty": 1,
+    "unit": "can",
+    "food": "chickpeas",
+    "grams": 240
+   },
+   {
+    "name": "crushed tomatoes (400 g)",
+    "qty": 1,
+    "unit": "can",
+    "food": "crushed-tomatoes",
+    "grams": 400
+   },
+   {
+    "name": "onion, chopped",
+    "qty": 1,
+    "food": "onion",
+    "grams": 150
+   },
+   {
+    "name": "carrot, finely chopped",
+    "qty": 1,
+    "food": "carrot",
+    "grams": 80
+   },
+   {
+    "name": "red pepper, chopped",
+    "qty": 1,
+    "food": "red-pepper",
+    "grams": 150
+   },
+   {
+    "name": "olive oil",
+    "qty": 3,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 40
+   },
+   {
+    "name": "parsley, chopped",
+    "qty": 20,
+    "unit": "g",
+    "food": "parsley",
+    "grams": 20
+   },
+   {
+    "name": "cumin, chili flakes and salt"
+   }
+  ],
+  "steps": [
+   "Fry the onion, carrot and pepper in the oil for 8 minutes, until soft.",
+   "Add the tomatoes, cumin, chili and salt, and bubble for 5 minutes.",
+   "Stir in the burghul, chickpeas and 350 ml of water. Cover and cook on low for 12 minutes.",
+   "Take off the heat and rest 10 minutes with the lid on. Fluff and add the parsley."
+  ],
+  "pack": {
+   "how": "either",
+   "days": 4,
+   "tip": "Good cold from the box, or warm with yogurt."
+  },
+  "macros": {
+   "kcal": 450,
+   "protein": 15,
+   "carbs": 76,
+   "fat": 13,
+   "fiber": 16
+  }
+ },
+ "couscous-salad": {
+  "serves": 4,
+  "minutes": 20,
+  "ingredients": [
+   {
+    "name": "couscous",
+    "qty": 250,
+    "unit": "g",
+    "food": "couscous",
+    "grams": 250
+   },
+   {
+    "name": "chickpeas, drained (240 g)",
+    "qty": 1,
+    "unit": "can",
+    "food": "chickpeas",
+    "grams": 240
+   },
+   {
+    "name": "red pepper, finely chopped",
+    "qty": 1,
+    "food": "red-pepper",
+    "grams": 150
+   },
+   {
+    "name": "small cucumbers, finely chopped",
+    "qty": 2,
+    "food": "cucumber",
+    "grams": 200
+   },
+   {
+    "name": "parsley and mint, chopped",
+    "qty": 40,
+    "unit": "g",
+    "food": "parsley",
+    "grams": 40
+   },
+   {
+    "name": "feta, crumbled",
+    "qty": 100,
+    "unit": "g",
+    "food": "feta",
+    "grams": 100
+   },
+   {
+    "name": "olive oil",
+    "qty": 3,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 40
+   },
+   {
+    "name": "lemon juice",
+    "qty": 4,
+    "unit": "tbsp",
+    "food": "lemon-juice",
+    "grams": 60
+   },
+   {
+    "name": "salt and black pepper"
+   }
+  ],
+  "steps": [
+   "Pour 300 ml of boiling water over the couscous with a pinch of salt. Cover for 5 minutes, then fluff with a fork.",
+   "Stir in the oil and lemon while it is warm, then let it cool.",
+   "Fold in the chickpeas, vegetables, herbs and feta. Season."
+  ],
+  "pack": {
+   "how": "cold",
+   "days": 3,
+   "tip": "One box, one fork. Keep it cold because of the feta."
+  },
+  "macros": {
+   "kcal": 500,
+   "protein": 17,
+   "carbs": 69,
+   "fat": 18,
+   "fiber": 8
+  }
+ },
+ "pesto-pasta-salad": {
+  "serves": 3,
+  "minutes": 20,
+  "ingredients": [
+   {
+    "name": "short pasta",
+    "qty": 240,
+    "unit": "g",
+    "food": "pasta",
+    "grams": 240
+   },
+   {
+    "name": "basil pesto",
+    "qty": 70,
+    "unit": "g",
+    "food": "pesto",
+    "grams": 70
+   },
+   {
+    "name": "low-fat Greek yogurt",
+    "qty": 100,
+    "unit": "g",
+    "food": "greek-yogurt-2",
+    "grams": 100
+   },
+   {
+    "name": "cherry tomatoes, halved",
+    "qty": 250,
+    "unit": "g",
+    "food": "tomato",
+    "grams": 250
+   },
+   {
+    "name": "rocca or baby spinach",
+    "qty": 100,
+    "unit": "g",
+    "food": "arugula",
+    "grams": 100
+   },
+   {
+    "name": "mozzarella, in small cubes",
+    "qty": 120,
+    "unit": "g",
+    "food": "mozzarella",
+    "grams": 120
+   },
+   {
+    "name": "lemon juice",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "lemon-juice",
+    "grams": 15
+   },
+   {
+    "name": "salt and black pepper"
+   }
+  ],
+  "steps": [
+   "Cook the pasta in salted water until just tender. Drain, rinse with cold water and drain again.",
+   "Mix the pesto, yogurt and lemon. It gives you the creaminess with less oil.",
+   "Toss with the pasta, tomatoes, mozzarella and greens. Season."
+  ],
+  "pack": {
+   "how": "cold",
+   "days": 3,
+   "tip": "Take it out of the fridge 20 minutes before lunch."
+  },
+  "macros": {
+   "kcal": 540,
+   "protein": 27,
+   "carbs": 69,
+   "fat": 17,
+   "fiber": 5
+  }
+ },
+ "turkey-sandwich": {
+  "serves": 1,
+  "minutes": 10,
+  "ingredients": [
+   {
+    "name": "whole-wheat bread",
+    "qty": 2,
+    "unit": "slices",
+    "food": "ww-bread",
+    "grams": 80
+   },
+   {
+    "name": "sliced turkey breast",
+    "qty": 120,
+    "unit": "g",
+    "food": "deli-turkey",
+    "grams": 120
+   },
+   {
+    "name": "avocado, mashed",
+    "qty": 0.25,
+    "food": "avocado",
+    "grams": 40
+   },
+   {
+    "name": "mustard",
+    "qty": 1,
+    "unit": "tsp",
+    "food": "mustard",
+    "grams": 5
+   },
+   {
+    "name": "tomato, sliced",
+    "qty": 0.5,
+    "food": "tomato",
+    "grams": 60
+   },
+   {
+    "name": "lettuce or rocca",
+    "qty": 30,
+    "unit": "g",
+    "food": "romaine",
+    "grams": 30
+   },
+   {
+    "name": "pickle, on the side",
+    "qty": 1,
+    "food": "pickles",
+    "grams": 40
+   }
+  ],
+  "steps": [
+   "Toast the bread lightly and let it cool, so it does not go soggy.",
+   "Spread avocado on one slice and mustard on the other.",
+   "Layer the greens, turkey and tomato. Close, press gently and cut in half."
+  ],
+  "pack": {
+   "how": "cold",
+   "days": 1,
+   "tip": "Wrap it in paper first, then a bag. The bread stays dry."
+  },
+  "macros": {
+   "kcal": 420,
+   "protein": 38,
+   "carbs": 46,
+   "fat": 10,
+   "fiber": 10
+  }
+ },
+ "chili": {
+  "serves": 5,
+  "minutes": 50,
+  "ingredients": [
+   {
+    "name": "lean minced beef",
+    "qty": 600,
+    "unit": "g",
+    "food": "beef-lean",
+    "grams": 600
+   },
+   {
+    "name": "red beans, drained (250 g)",
+    "qty": 1,
+    "unit": "can",
+    "food": "kidney-beans",
+    "grams": 250
+   },
+   {
+    "name": "crushed tomatoes (800 g)",
+    "qty": 2,
+    "unit": "cans",
+    "food": "crushed-tomatoes",
+    "grams": 800
+   },
+   {
+    "name": "onion, chopped",
+    "qty": 1,
+    "food": "onion",
+    "grams": 150
+   },
+   {
+    "name": "red pepper, chopped",
+    "qty": 1,
+    "food": "red-pepper",
+    "grams": 150
+   },
+   {
+    "name": "garlic, crushed",
+    "qty": 3,
+    "unit": "cloves",
+    "food": "garlic",
+    "grams": 9
+   },
+   {
+    "name": "tomato paste",
+    "qty": 2,
+    "unit": "tbsp",
+    "food": "tomato-paste",
+    "grams": 32
+   },
+   {
+    "name": "olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 13.5
+   },
+   {
+    "name": "rice, to serve",
+    "qty": 150,
+    "unit": "g",
+    "food": "rice",
+    "grams": 150
+   },
+   {
+    "name": "cumin and paprika, mixed",
+    "qty": 1,
+    "unit": "tbsp"
+   },
+   {
+    "name": "chili powder and salt"
+   }
+  ],
+  "steps": [
+   "Brown the beef in the oil on high heat, breaking it up. Add the onion and pepper and cook 5 minutes.",
+   "Stir in the garlic, spices, chili and tomato paste for 1 minute.",
+   "Add the tomatoes and beans with half a can of water. Simmer 30 minutes, until thick. Salt to taste.",
+   "Meanwhile, cook the rice. Divide everything into boxes."
+  ],
+  "pack": {
+   "how": "heat",
+   "days": 4,
+   "tip": "Freezes well for up to 3 months in single boxes."
+  },
+  "macros": {
+   "kcal": 460,
+   "protein": 35,
+   "carbs": 53,
+   "fat": 12,
+   "fiber": 8
+  }
+ },
+ "chicken-fried-rice": {
+  "serves": 3,
+  "minutes": 25,
+  "ingredients": [
+   {
+    "name": "rice, cooked and chilled (about 550 g cooked)",
+    "qty": 200,
+    "unit": "g",
+    "food": "rice",
+    "grams": 200
+   },
+   {
+    "name": "chicken breast, in small cubes",
+    "qty": 350,
+    "unit": "g",
+    "food": "chicken-breast",
+    "grams": 350
+   },
+   {
+    "name": "eggs, beaten",
+    "qty": 2,
+    "food": "egg",
+    "grams": 100
+   },
+   {
+    "name": "frozen peas",
+    "qty": 150,
+    "unit": "g",
+    "food": "peas",
+    "grams": 150
+   },
+   {
+    "name": "carrots, finely chopped",
+    "qty": 2,
+    "food": "carrot",
+    "grams": 150
+   },
+   {
+    "name": "green onions, sliced",
+    "qty": 4,
+    "food": "scallion",
+    "grams": 60
+   },
+   {
+    "name": "oil",
+    "qty": 2,
+    "unit": "tbsp",
+    "food": "oil",
+    "grams": 27
+   },
+   {
+    "name": "soy sauce",
+    "qty": 3,
+    "unit": "tbsp",
+    "food": "soy-sauce",
+    "grams": 48
+   },
+   {
+    "name": "garlic, crushed",
+    "qty": 2,
+    "unit": "cloves",
+    "food": "garlic",
+    "grams": 6
+   }
+  ],
+  "steps": [
+   "Use rice you cooked earlier and chilled. Break up the lumps with your hands.",
+   "Fry the chicken in half the oil on high heat for 5 minutes, until cooked through. Set aside.",
+   "Add the rest of the oil and cook the carrots, peas and garlic for 3 minutes. Push aside and scramble the eggs in the gap.",
+   "Add the rice, chicken and soy sauce. Toss on high heat for 3 minutes. Finish with the green onions."
+  ],
+  "pack": {
+   "how": "heat",
+   "days": 2,
+   "tip": "Cool the rice quickly and keep it in the fridge. Reheat until steaming."
+  },
+  "macros": {
+   "kcal": 590,
+   "protein": 40,
+   "carbs": 68,
+   "fat": 16,
+   "fiber": 5
+  }
+ },
+ "cobb-salad": {
+  "serves": 2,
+  "minutes": 20,
+  "ingredients": [
+   {
+    "name": "cooked turkey or chicken breast, in cubes",
+    "qty": 250,
+    "unit": "g",
+    "food": "roast-turkey",
+    "grams": 250
+   },
+   {
+    "name": "eggs, hard-boiled",
+    "qty": 2,
+    "food": "egg",
+    "grams": 100
+   },
+   {
+    "name": "romaine lettuce, chopped",
+    "qty": 200,
+    "unit": "g",
+    "food": "romaine",
+    "grams": 200
+   },
+   {
+    "name": "avocado, sliced",
+    "qty": 0.5,
+    "food": "avocado",
+    "grams": 75
+   },
+   {
+    "name": "tomatoes, chopped",
+    "qty": 150,
+    "unit": "g",
+    "food": "tomato",
+    "grams": 150
+   },
+   {
+    "name": "feta or blue cheese, crumbled",
+    "qty": 30,
+    "unit": "g",
+    "food": "feta",
+    "grams": 30
+   },
+   {
+    "name": "black olives, sliced",
+    "qty": 40,
+    "unit": "g",
+    "food": "olives",
+    "grams": 40
+   },
+   {
+    "name": "olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 13.5
+   },
+   {
+    "name": "vinegar or lemon juice",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "lemon-juice",
+    "grams": 15
+   },
+   {
+    "name": "mustard",
+    "qty": 1,
+    "unit": "tsp",
+    "food": "mustard",
+    "grams": 5
+   },
+   {
+    "name": "salt and black pepper"
+   }
+  ],
+  "steps": [
+   "Boil the eggs for 9 minutes, cool in cold water, then peel and quarter.",
+   "Lay the lettuce in two boxes and arrange everything else in rows on top.",
+   "Shake the oil, vinegar, mustard, salt and pepper in a jar. Pour over when you eat."
+  ],
+  "pack": {
+   "how": "cold",
+   "days": 2,
+   "tip": "Put the avocado in last, with lemon on it so it stays green."
+  },
+  "macros": {
+   "kcal": 470,
+   "protein": 49,
+   "carbs": 12,
+   "fat": 26,
+   "fiber": 6
+  }
+ },
+ "poke-bowl": {
+  "serves": 2,
+  "minutes": 30,
+  "ingredients": [
+   {
+    "name": "salmon fillet",
+    "qty": 280,
+    "unit": "g",
+    "food": "salmon",
+    "grams": 280
+   },
+   {
+    "name": "rice",
+    "qty": 130,
+    "unit": "g",
+    "food": "rice",
+    "grams": 130
+   },
+   {
+    "name": "frozen edamame, shelled",
+    "qty": 120,
+    "unit": "g",
+    "food": "edamame",
+    "grams": 120
+   },
+   {
+    "name": "small cucumber, sliced",
+    "qty": 1,
+    "food": "cucumber",
+    "grams": 100
+   },
+   {
+    "name": "mango, in cubes",
+    "qty": 0.5,
+    "food": "mango",
+    "grams": 120
+   },
+   {
+    "name": "red cabbage, shredded",
+    "qty": 80,
+    "unit": "g",
+    "food": "red-cabbage",
+    "grams": 80
+   },
+   {
+    "name": "soy sauce",
+    "qty": 2,
+    "unit": "tbsp",
+    "food": "soy-sauce",
+    "grams": 32
+   },
+   {
+    "name": "lime juice",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "lime-juice",
+    "grams": 15
+   },
+   {
+    "name": "sesame oil",
+    "qty": 1,
+    "unit": "tsp",
+    "food": "sesame-oil",
+    "grams": 5
+   },
+   {
+    "name": "sesame seeds",
+    "qty": 1,
+    "unit": "tsp",
+    "food": "sesame",
+    "grams": 3
+   }
+  ],
+  "steps": [
+   "Cook the rice. Boil the edamame for 4 minutes and drain.",
+   "Brush the salmon with a little soy sauce and bake at 200 °C for 12 minutes, until it flakes.",
+   "Mix the rest of the soy sauce with the lime and sesame oil.",
+   "Divide the rice into bowls. Top with salmon, edamame, cucumber, mango and cabbage. Finish with dressing and sesame."
+  ],
+  "pack": {
+   "how": "cold",
+   "days": 2,
+   "tip": "Baked salmon is the safe choice for a lunch box. Keep raw fish for home."
+  },
+  "macros": {
+   "kcal": 690,
+   "protein": 43,
+   "carbs": 72,
+   "fat": 26,
+   "fiber": 6
+  }
+ },
+ "burrito-bowl": {
+  "serves": 3,
+  "minutes": 30,
+  "ingredients": [
+   {
+    "name": "chicken breast",
+    "qty": 450,
+    "unit": "g",
+    "food": "chicken-breast",
+    "grams": 450
+   },
+   {
+    "name": "rice",
+    "qty": 150,
+    "unit": "g",
+    "food": "rice",
+    "grams": 150
+   },
+   {
+    "name": "black beans, rinsed (250 g)",
+    "qty": 1,
+    "unit": "can",
+    "food": "black-beans",
+    "grams": 250
+   },
+   {
+    "name": "sweetcorn, drained",
+    "qty": 150,
+    "unit": "g",
+    "food": "corn-can",
+    "grams": 150
+   },
+   {
+    "name": "tomato salsa",
+    "qty": 150,
+    "unit": "g",
+    "food": "salsa",
+    "grams": 150
+   },
+   {
+    "name": "romaine lettuce, shredded",
+    "qty": 100,
+    "unit": "g",
+    "food": "romaine",
+    "grams": 100
+   },
+   {
+    "name": "avocado, sliced",
+    "qty": 0.5,
+    "food": "avocado",
+    "grams": 75
+   },
+   {
+    "name": "low-fat Greek yogurt",
+    "qty": 100,
+    "unit": "g",
+    "food": "greek-yogurt-2",
+    "grams": 100
+   },
+   {
+    "name": "olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 13.5
+   },
+   {
+    "name": "lime, juiced",
+    "qty": 1,
+    "food": "lime-juice",
+    "grams": 30
+   },
+   {
+    "name": "paprika, cumin, garlic powder and salt"
+   }
+  ],
+  "steps": [
+   "Cook the rice and stir in half the lime juice.",
+   "Rub the chicken with oil, spices and salt. Cook in a hot pan for 6 minutes a side. Rest, then slice.",
+   "Warm the beans and corn together with a pinch of cumin.",
+   "Build three bowls: rice, beans, corn, chicken, lettuce and salsa. Top with avocado, yogurt and the rest of the lime."
+  ],
+  "pack": {
+   "how": "either",
+   "days": 3,
+   "tip": "Warm the rice, beans and chicken first. Add the cold toppings after."
+  },
+  "macros": {
+   "kcal": 600,
+   "protein": 49,
+   "carbs": 70,
+   "fat": 14,
+   "fiber": 11
+  }
+ },
+ "stuffed-peppers": {
+  "serves": 4,
+  "minutes": 60,
+  "ingredients": [
+   {
+    "name": "peppers, tops cut off",
+    "qty": 4,
+    "unit": "large",
+    "food": "red-pepper",
+    "grams": 700
+   },
+   {
+    "name": "lean minced turkey or beef",
+    "qty": 450,
+    "unit": "g",
+    "food": "turkey-mince",
+    "grams": 450
+   },
+   {
+    "name": "rice",
+    "qty": 120,
+    "unit": "g",
+    "food": "rice",
+    "grams": 120
+   },
+   {
+    "name": "crushed tomatoes (400 g)",
+    "qty": 1,
+    "unit": "can",
+    "food": "crushed-tomatoes",
+    "grams": 400
+   },
+   {
+    "name": "onion, finely chopped",
+    "qty": 1,
+    "food": "onion",
+    "grams": 150
+   },
+   {
+    "name": "garlic, crushed",
+    "qty": 2,
+    "unit": "cloves",
+    "food": "garlic",
+    "grams": 6
+   },
+   {
+    "name": "mozzarella, grated",
+    "qty": 80,
+    "unit": "g",
+    "food": "mozzarella",
+    "grams": 80
+   },
+   {
+    "name": "olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 13.5
+   },
+   {
+    "name": "7 spices, salt and black pepper"
+   }
+  ],
+  "steps": [
+   "Heat the oven to 190 °C. Boil the rice for 8 minutes, so it is only half cooked, and drain.",
+   "Brown the meat with the onion in the oil. Add the garlic, spices, salt and half the tomatoes. Stir in the rice.",
+   "Fill the peppers and stand them in a dish. Pour the rest of the tomatoes and a cup of water around them.",
+   "Cover with foil and bake 35 minutes. Uncover, add the cheese, and bake 10 minutes more."
+  ],
+  "pack": {
+   "how": "heat",
+   "days": 3,
+   "tip": "Two halves fit a flat box. Reheat covered."
+  },
+  "macros": {
+   "kcal": 450,
+   "protein": 32,
+   "carbs": 46,
+   "fat": 17,
+   "fiber": 7
+  }
+ },
+ "red-rice-chicken": {
+  "serves": 4,
+  "minutes": 45,
+  "ingredients": [
+   {
+    "name": "skinless chicken thighs, in pieces",
+    "qty": 600,
+    "unit": "g",
+    "food": "chicken-thigh",
+    "grams": 600
+   },
+   {
+    "name": "rice, rinsed",
+    "qty": 250,
+    "unit": "g",
+    "food": "rice",
+    "grams": 250
+   },
+   {
+    "name": "crushed tomatoes (400 g)",
+    "qty": 1,
+    "unit": "can",
+    "food": "crushed-tomatoes",
+    "grams": 400
+   },
+   {
+    "name": "onion, chopped",
+    "qty": 1,
+    "food": "onion",
+    "grams": 150
+   },
+   {
+    "name": "frozen peas",
+    "qty": 150,
+    "unit": "g",
+    "food": "peas",
+    "grams": 150
+   },
+   {
+    "name": "tomato paste",
+    "qty": 2,
+    "unit": "tbsp",
+    "food": "tomato-paste",
+    "grams": 32
+   },
+   {
+    "name": "olive oil",
+    "qty": 2,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 27
+   },
+   {
+    "name": "garlic, crushed",
+    "qty": 3,
+    "unit": "cloves",
+    "food": "garlic",
+    "grams": 9
+   },
+   {
+    "name": "cumin",
+    "qty": 1,
+    "unit": "tsp"
+   },
+   {
+    "name": "paprika, cinnamon, chili and salt"
+   }
+  ],
+  "steps": [
+   "Brown the chicken in the oil for 6 minutes. Take it out and soften the onion in the same pot.",
+   "Stir in the garlic, spices and tomato paste for 1 minute, then the tomatoes and 350 ml of water. Salt it well.",
+   "Add the rice and chicken. Bring to a boil, cover, and cook on low for 18 minutes.",
+   "Scatter the peas on top, cover and rest 10 minutes off the heat. Fluff and serve."
+  ],
+  "pack": {
+   "how": "heat",
+   "days": 3,
+   "tip": "Add a splash of water before you reheat it."
+  },
+  "macros": {
+   "kcal": 560,
+   "protein": 38,
+   "carbs": 68,
+   "fat": 14,
+   "fiber": 5
+  }
+ },
+ "yellow-dal": {
+  "serves": 4,
+  "minutes": 35,
+  "ingredients": [
+   {
+    "name": "red or yellow split lentils, rinsed",
+    "qty": 250,
+    "unit": "g",
+    "food": "red-lentils",
+    "grams": 250
+   },
+   {
+    "name": "onion, chopped",
+    "qty": 1,
+    "food": "onion",
+    "grams": 150
+   },
+   {
+    "name": "tomato, chopped",
+    "qty": 1,
+    "food": "tomato",
+    "grams": 120
+   },
+   {
+    "name": "garlic, crushed",
+    "qty": 3,
+    "unit": "cloves",
+    "food": "garlic",
+    "grams": 9
+   },
+   {
+    "name": "grated ginger",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "ginger",
+    "grams": 10
+   },
+   {
+    "name": "oil or ghee",
+    "qty": 2,
+    "unit": "tbsp",
+    "food": "oil",
+    "grams": 27
+   },
+   {
+    "name": "flatbreads or naan",
+    "qty": 4,
+    "unit": "small",
+    "food": "pita",
+    "grams": 240
+   },
+   {
+    "name": "low-fat yogurt",
+    "qty": 200,
+    "unit": "g",
+    "food": "yogurt-low",
+    "grams": 200
+   },
+   {
+    "name": "turmeric",
+    "qty": 1,
+    "unit": "tsp"
+   },
+   {
+    "name": "cumin seeds, chili, salt and coriander"
+   }
+  ],
+  "steps": [
+   "Simmer the lentils with the turmeric in 1 litre of water for 20 minutes, until soft. Salt them.",
+   "Fry the cumin seeds in the oil for 30 seconds. Add the onion and cook until golden.",
+   "Add the garlic, ginger, chili and tomato and cook 3 minutes. Stir it all into the lentils.",
+   "Simmer 5 minutes more. Serve with warm bread and yogurt."
+  ],
+  "pack": {
+   "how": "heat",
+   "days": 4,
+   "tip": "Thickens in the fridge. Loosen it with water."
+  },
+  "macros": {
+   "kcal": 510,
+   "protein": 24,
+   "carbs": 82,
+   "fat": 10,
+   "fiber": 9
+  }
+ },
+ "noodle-salad": {
+  "serves": 3,
+  "minutes": 25,
+  "ingredients": [
+   {
+    "name": "rice noodles",
+    "qty": 200,
+    "unit": "g",
+    "food": "rice-noodles",
+    "grams": 200
+   },
+   {
+    "name": "firm tofu or cooked chicken, in cubes",
+    "qty": 300,
+    "unit": "g",
+    "food": "tofu",
+    "grams": 300
+   },
+   {
+    "name": "mango, in cubes",
+    "qty": 1,
+    "food": "mango",
+    "grams": 250
+   },
+   {
+    "name": "carrots, grated",
+    "qty": 2,
+    "food": "carrot",
+    "grams": 150
+   },
+   {
+    "name": "avocado, in cubes",
+    "qty": 0.5,
+    "food": "avocado",
+    "grams": 75
+   },
+   {
+    "name": "mint and coriander",
+    "qty": 20,
+    "unit": "g",
+    "food": "mint",
+    "grams": 20
+   },
+   {
+    "name": "black sesame seeds",
+    "qty": 2,
+    "unit": "tbsp",
+    "food": "sesame",
+    "grams": 18
+   },
+   {
+    "name": "soy sauce",
+    "qty": 3,
+    "unit": "tbsp",
+    "food": "soy-sauce",
+    "grams": 48
+   },
+   {
+    "name": "lime juice",
+    "qty": 3,
+    "unit": "tbsp",
+    "food": "lime-juice",
+    "grams": 45
+   },
+   {
+    "name": "honey",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "honey",
+    "grams": 21
+   },
+   {
+    "name": "sesame oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "sesame-oil",
+    "grams": 13.5
+   }
+  ],
+  "steps": [
+   "Soak or boil the noodles as the packet says. Rinse in cold water and drain well.",
+   "Brown the tofu in a non-stick pan for 6 minutes, turning.",
+   "Whisk the soy sauce, lime, honey and sesame oil.",
+   "Toss the noodles with the tofu, mango, carrot, avocado and herbs. Dress and top with sesame."
+  ],
+  "pack": {
+   "how": "cold",
+   "days": 2,
+   "tip": "Carry the dressing apart and toss at your desk."
+  },
+  "macros": {
+   "kcal": 550,
+   "protein": 19,
+   "carbs": 84,
+   "fat": 16,
+   "fiber": 8
+  }
+ },
+ "sweet-potato-bowl": {
+  "serves": 3,
+  "minutes": 40,
+  "ingredients": [
+   {
+    "name": "sweet potatoes, in thick slices",
+    "qty": 700,
+    "unit": "g",
+    "food": "sweet-potato",
+    "grams": 700
+   },
+   {
+    "name": "quinoa",
+    "qty": 120,
+    "unit": "g",
+    "food": "quinoa",
+    "grams": 120
+   },
+   {
+    "name": "chickpeas, drained (240 g)",
+    "qty": 1,
+    "unit": "can",
+    "food": "chickpeas",
+    "grams": 240
+   },
+   {
+    "name": "kale or spinach",
+    "qty": 150,
+    "unit": "g",
+    "food": "kale",
+    "grams": 150
+   },
+   {
+    "name": "olive oil",
+    "qty": 2,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 27
+   },
+   {
+    "name": "tahini",
+    "qty": 3,
+    "unit": "tbsp",
+    "food": "tahini",
+    "grams": 45
+   },
+   {
+    "name": "lemon juice",
+    "qty": 3,
+    "unit": "tbsp",
+    "food": "lemon-juice",
+    "grams": 45
+   },
+   {
+    "name": "garlic, crushed",
+    "qty": 1,
+    "unit": "clove",
+    "food": "garlic",
+    "grams": 3
+   },
+   {
+    "name": "paprika, cumin and salt"
+   }
+  ],
+  "steps": [
+   "Heat the oven to 210 °C. Toss the sweet potatoes and chickpeas with the oil, paprika, cumin and salt. Roast 30 minutes.",
+   "Cook the quinoa in twice its volume of water for 15 minutes.",
+   "Rub the kale with a little salt and lemon until it softens.",
+   "Whisk the tahini, the rest of the lemon, garlic and 4 tablespoons of cold water until smooth. Build the bowls and drizzle."
+  ],
+  "pack": {
+   "how": "either",
+   "days": 4,
+   "tip": "Keep the tahini sauce in a jar."
+  },
+  "macros": {
+   "kcal": 650,
+   "protein": 19,
+   "carbs": 97,
+   "fat": 23,
+   "fiber": 18
+  }
+ },
+ "bazella": {
+  "serves": 4,
+  "minutes": 50,
+  "ingredients": [
+   {
+    "name": "lean minced beef",
+    "qty": 500,
+    "unit": "g",
+    "food": "beef-lean",
+    "grams": 500
+   },
+   {
+    "name": "frozen peas",
+    "qty": 500,
+    "unit": "g",
+    "food": "peas",
+    "grams": 500
+   },
+   {
+    "name": "carrots, in cubes",
+    "qty": 3,
+    "food": "carrot",
+    "grams": 250
+   },
+   {
+    "name": "baby potatoes, halved",
+    "qty": 600,
+    "unit": "g",
+    "food": "potato",
+    "grams": 600
+   },
+   {
+    "name": "onion, chopped",
+    "qty": 1,
+    "food": "onion",
+    "grams": 150
+   },
+   {
+    "name": "garlic, crushed",
+    "qty": 2,
+    "unit": "cloves",
+    "food": "garlic",
+    "grams": 6
+   },
+   {
+    "name": "tomato paste",
+    "qty": 2,
+    "unit": "tbsp",
+    "food": "tomato-paste",
+    "grams": 32
+   },
+   {
+    "name": "olive oil",
+    "qty": 2,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 27
+   },
+   {
+    "name": "7 spices, salt and black pepper"
+   }
+  ],
+  "steps": [
+   "Season the beef with 7 spices, salt and pepper. Roll into walnut-size balls and brown them in half the oil. Set aside.",
+   "Soften the onion and carrots in the same pot. Add the garlic and tomato paste for 1 minute.",
+   "Add the peas, meatballs and 500 ml of water. Cover and simmer 20 minutes.",
+   "Meanwhile, boil the potatoes until tender and toss them with the rest of the oil and some salt."
+  ],
+  "pack": {
+   "how": "heat",
+   "days": 3,
+   "tip": "Pack the potatoes in the same box. They soak up the sauce."
+  },
+  "macros": {
+   "kcal": 510,
+   "protein": 37,
+   "carbs": 55,
+   "fat": 16,
+   "fiber": 12
+  }
+ },
+ "chicken-pomegranate-salad": {
+  "serves": 3,
+  "minutes": 25,
+  "ingredients": [
+   {
+    "name": "chicken breast",
+    "qty": 450,
+    "unit": "g",
+    "food": "chicken-breast",
+    "grams": 450
+   },
+   {
+    "name": "eggs, hard-boiled",
+    "qty": 3,
+    "food": "egg",
+    "grams": 150
+   },
+   {
+    "name": "pomegranate, seeds only",
+    "qty": 1,
+    "food": "pomegranate",
+    "grams": 150
+   },
+   {
+    "name": "romaine lettuce, chopped",
+    "qty": 1,
+    "unit": "head",
+    "food": "romaine",
+    "grams": 300
+   },
+   {
+    "name": "carrot, in ribbons",
+    "qty": 1,
+    "food": "carrot",
+    "grams": 80
+   },
+   {
+    "name": "low-fat Greek yogurt",
+    "qty": 150,
+    "unit": "g",
+    "food": "greek-yogurt-2",
+    "grams": 150
+   },
+   {
+    "name": "olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 13.5
+   },
+   {
+    "name": "lemon juice",
+    "qty": 2,
+    "unit": "tbsp",
+    "food": "lemon-juice",
+    "grams": 30
+   },
+   {
+    "name": "pomegranate molasses",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "molasses",
+    "grams": 20
+   },
+   {
+    "name": "salt and black pepper"
+   }
+  ],
+  "steps": [
+   "Simmer the chicken in salted water for 14 minutes. Rest it 5 minutes, then shred with two forks.",
+   "Mix the yogurt, oil, lemon, salt and pepper. Toss half of it with the chicken.",
+   "Layer the lettuce, carrot and chicken. Top with egg wedges and pomegranate seeds.",
+   "Finish with the rest of the dressing and the pomegranate molasses."
+  ],
+  "pack": {
+   "how": "cold",
+   "days": 2,
+   "tip": "Pack the seeds and eggs on top so nothing goes soggy."
+  },
+  "macros": {
+   "kcal": 420,
+   "protein": 47,
+   "carbs": 23,
+   "fat": 15,
+   "fiber": 5
+  }
+ },
+ "tuna-avocado-salad": {
+  "serves": 2,
+  "minutes": 10,
+  "ingredients": [
+   {
+    "name": "tuna in water, drained (240 g)",
+    "qty": 2,
+    "unit": "cans",
+    "food": "tuna-can",
+    "grams": 240
+   },
+   {
+    "name": "avocado, in cubes",
+    "qty": 0.5,
+    "food": "avocado",
+    "grams": 75
+   },
+   {
+    "name": "cherry tomatoes, quartered",
+    "qty": 200,
+    "unit": "g",
+    "food": "tomato",
+    "grams": 200
+   },
+   {
+    "name": "baby greens",
+    "qty": 100,
+    "unit": "g",
+    "food": "spinach",
+    "grams": 100
+   },
+   {
+    "name": "capers",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "capers",
+    "grams": 9
+   },
+   {
+    "name": "olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 13.5
+   },
+   {
+    "name": "lemon juice",
+    "qty": 2,
+    "unit": "tbsp",
+    "food": "lemon-juice",
+    "grams": 30
+   },
+   {
+    "name": "salt and black pepper"
+   }
+  ],
+  "steps": [
+   "Drain the tuna well and flake it with half the lemon juice and some pepper.",
+   "Toss the avocado in the rest of the lemon so it keeps its color.",
+   "Arrange the greens, tomatoes, avocado, tuna and capers. Drizzle with oil."
+  ],
+  "pack": {
+   "how": "cold",
+   "days": 1,
+   "tip": "Make it in the morning. Bring crackers or bread if you want more carbs."
+  },
+  "macros": {
+   "kcal": 290,
+   "protein": 34,
+   "carbs": 10,
+   "fat": 14,
+   "fiber": 5
+  }
+ },
+ "overnight-oats": {
+  "serves": 2,
+  "minutes": 10,
+  "ingredients": [
+   {
+    "name": "oats",
+    "qty": 100,
+    "unit": "g",
+    "food": "oats",
+    "grams": 100
+   },
+   {
+    "name": "low-fat milk",
+    "qty": 250,
+    "unit": "ml",
+    "food": "milk-1",
+    "grams": 250
+   },
+   {
+    "name": "fat-free Greek yogurt",
+    "qty": 200,
+    "unit": "g",
+    "food": "greek-yogurt-0",
+    "grams": 200
+   },
+   {
+    "name": "chia seeds",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "chia",
+    "grams": 12
+   },
+   {
+    "name": "apple, in cubes",
+    "qty": 1,
+    "food": "apple",
+    "grams": 180
+   },
+   {
+    "name": "honey",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "honey",
+    "grams": 21
+   },
+   {
+    "name": "walnuts, chopped",
+    "qty": 15,
+    "unit": "g",
+    "food": "walnuts",
+    "grams": 15
+   },
+   {
+    "name": "cinnamon"
+   }
+  ],
+  "steps": [
+   "Stir the oats, milk, yogurt, chia, honey and cinnamon together.",
+   "Divide between two jars, close, and leave in the fridge for at least 4 hours.",
+   "Top with apple and walnuts."
+  ],
+  "pack": {
+   "how": "cold",
+   "days": 4,
+   "tip": "Make a few jars on Sunday. Add the apple in the morning."
+  },
+  "macros": {
+   "kcal": 450,
+   "protein": 24,
+   "carbs": 69,
+   "fat": 12,
+   "fiber": 9
+  }
+ },
+ "chicken-power-bowl": {
+  "serves": 2,
+  "minutes": 25,
+  "ingredients": [
+   {
+    "name": "chicken breast",
+    "qty": 400,
+    "unit": "g",
+    "food": "chicken-breast",
+    "grams": 400
+   },
+   {
+    "name": "green beans, trimmed",
+    "qty": 200,
+    "unit": "g",
+    "food": "green-beans",
+    "grams": 200
+   },
+   {
+    "name": "red or yellow pepper, in strips",
+    "qty": 1,
+    "food": "red-pepper",
+    "grams": 150
+   },
+   {
+    "name": "carrot, in sticks",
+    "qty": 1,
+    "food": "carrot",
+    "grams": 80
+   },
+   {
+    "name": "red onion, in wedges",
+    "qty": 1,
+    "food": "onion",
+    "grams": 100
+   },
+   {
+    "name": "brown rice",
+    "qty": 100,
+    "unit": "g",
+    "food": "brown-rice",
+    "grams": 100
+   },
+   {
+    "name": "olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 13.5
+   },
+   {
+    "name": "lemon juice",
+    "qty": 2,
+    "unit": "tbsp",
+    "food": "lemon-juice",
+    "grams": 30
+   },
+   {
+    "name": "paprika, garlic powder, salt and black pepper"
+   }
+  ],
+  "steps": [
+   "Cook the rice.",
+   "Season the chicken with paprika, garlic, salt and pepper. Cook in half the oil for 6 minutes a side, until it is no longer pink. Rest, then slice.",
+   "In the same pan, cook the vegetables in the rest of the oil for 6 minutes, so they keep some bite.",
+   "Divide into bowls and squeeze lemon over the top."
+  ],
+  "pack": {
+   "how": "either",
+   "days": 4,
+   "tip": "The easiest one to cook in bulk on Sunday."
+  },
+  "macros": {
+   "kcal": 570,
+   "protein": 52,
+   "carbs": 59,
+   "fat": 14,
+   "fiber": 8
+  }
+ },
+ "protein-omelette": {
+  "serves": 1,
+  "minutes": 15,
+  "ingredients": [
+   {
+    "name": "eggs",
+    "qty": 2,
+    "food": "egg",
+    "grams": 100
+   },
+   {
+    "name": "egg whites (about 4)",
+    "qty": 150,
+    "unit": "g",
+    "food": "egg-white",
+    "grams": 150
+   },
+   {
+    "name": "broccoli, in small florets",
+    "qty": 100,
+    "unit": "g",
+    "food": "broccoli",
+    "grams": 100
+   },
+   {
+    "name": "cherry tomatoes, halved",
+    "qty": 60,
+    "unit": "g",
+    "food": "tomato",
+    "grams": 60
+   },
+   {
+    "name": "red onion, sliced",
+    "qty": 0.25,
+    "food": "onion",
+    "grams": 30
+   },
+   {
+    "name": "low-fat cottage cheese",
+    "qty": 100,
+    "unit": "g",
+    "food": "cottage",
+    "grams": 100
+   },
+   {
+    "name": "olive oil",
+    "qty": 1,
+    "unit": "tsp",
+    "food": "olive-oil",
+    "grams": 5
+   },
+   {
+    "name": "chives, salt and black pepper"
+   }
+  ],
+  "steps": [
+   "Cook the broccoli in the oil with a splash of water for 4 minutes, covered.",
+   "Beat the eggs and whites with salt and pepper. Pour over the broccoli and scatter the tomatoes and onion.",
+   "Cook on low, covered, for 5 minutes, until just set.",
+   "Serve with the cottage cheese and chives on the side."
+  ],
+  "pack": {
+   "how": "cold",
+   "days": 2,
+   "tip": "Good cold, folded in bread."
+  },
+  "macros": {
+   "kcal": 400,
+   "protein": 43,
+   "carbs": 18,
+   "fat": 18,
+   "fiber": 4
+  }
+ },
+ "greek-yogurt-bowl": {
+  "serves": 1,
+  "minutes": 5,
+  "ingredients": [
+   {
+    "name": "fat-free Greek yogurt",
+    "qty": 300,
+    "unit": "g",
+    "food": "greek-yogurt-0",
+    "grams": 300
+   },
+   {
+    "name": "strawberries, sliced",
+    "qty": 100,
+    "unit": "g",
+    "food": "strawberries",
+    "grams": 100
+   },
+   {
+    "name": "mango or peach, sliced",
+    "qty": 80,
+    "unit": "g",
+    "food": "mango",
+    "grams": 80
+   },
+   {
+    "name": "granola",
+    "qty": 25,
+    "unit": "g",
+    "food": "granola",
+    "grams": 25
+   },
+   {
+    "name": "honey",
+    "qty": 1,
+    "unit": "tsp",
+    "food": "honey",
+    "grams": 7
+   }
+  ],
+  "steps": [
+   "Spoon the yogurt into a bowl.",
+   "Top with fruit and granola, then drizzle with honey."
+  ],
+  "pack": {
+   "how": "cold",
+   "days": 1,
+   "tip": "Keep the granola in a separate small box."
+  },
+  "macros": {
+   "kcal": 400,
+   "protein": 35,
+   "carbs": 50,
+   "fat": 8,
+   "fiber": 6
+  }
+ },
+ "protein-pancakes": {
+  "serves": 2,
+  "minutes": 20,
+  "ingredients": [
+   {
+    "name": "oats",
+    "qty": 80,
+    "unit": "g",
+    "food": "oats",
+    "grams": 80
+   },
+   {
+    "name": "ripe banana",
+    "qty": 1,
+    "food": "banana",
+    "grams": 120
+   },
+   {
+    "name": "eggs",
+    "qty": 2,
+    "food": "egg",
+    "grams": 100
+   },
+   {
+    "name": "egg whites",
+    "qty": 150,
+    "unit": "g",
+    "food": "egg-white",
+    "grams": 150
+   },
+   {
+    "name": "low-fat cottage cheese",
+    "qty": 100,
+    "unit": "g",
+    "food": "cottage",
+    "grams": 100
+   },
+   {
+    "name": "vanilla whey protein",
+    "qty": 30,
+    "unit": "g",
+    "food": "whey",
+    "grams": 30
+   },
+   {
+    "name": "baking powder",
+    "qty": 1,
+    "unit": "tsp"
+   },
+   {
+    "name": "blueberries and banana, to top",
+    "qty": 100,
+    "unit": "g",
+    "food": "blueberries",
+    "grams": 100
+   },
+   {
+    "name": "maple syrup",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "maple",
+    "grams": 20
+   },
+   {
+    "name": "oil, for the pan",
+    "qty": 1,
+    "unit": "tsp",
+    "food": "oil",
+    "grams": 5
+   }
+  ],
+  "steps": [
+   "Blend the oats, banana, eggs, whites, cottage cheese, whey and baking powder until smooth. Rest 5 minutes.",
+   "Lightly oil a non-stick pan on medium-low heat. Pour small pancakes and cook 2 minutes, until bubbles show. Flip and cook 1 minute more.",
+   "Stack, top with fruit and drizzle with syrup."
+  ],
+  "macros": {
+   "kcal": 480,
+   "protein": 38,
+   "carbs": 59,
+   "fat": 12,
+   "fiber": 7
+  }
+ },
+ "lettuce-wraps": {
+  "serves": 3,
+  "minutes": 20,
+  "ingredients": [
+   {
+    "name": "chicken breast, finely chopped or minced",
+    "qty": 500,
+    "unit": "g",
+    "food": "chicken-breast",
+    "grams": 500
+   },
+   {
+    "name": "red pepper, finely chopped",
+    "qty": 1,
+    "food": "red-pepper",
+    "grams": 150
+   },
+   {
+    "name": "onion, finely chopped",
+    "qty": 1,
+    "food": "onion",
+    "grams": 100
+   },
+   {
+    "name": "mushrooms, finely chopped",
+    "qty": 100,
+    "unit": "g",
+    "food": "mushrooms",
+    "grams": 100
+   },
+   {
+    "name": "garlic, crushed",
+    "qty": 2,
+    "unit": "cloves",
+    "food": "garlic",
+    "grams": 6
+   },
+   {
+    "name": "grated ginger",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "ginger",
+    "grams": 10
+   },
+   {
+    "name": "soy sauce",
+    "qty": 3,
+    "unit": "tbsp",
+    "food": "soy-sauce",
+    "grams": 48
+   },
+   {
+    "name": "honey",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "honey",
+    "grams": 21
+   },
+   {
+    "name": "sesame oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "sesame-oil",
+    "grams": 13.5
+   },
+   {
+    "name": "crisp lettuce leaves",
+    "qty": 12,
+    "food": "romaine",
+    "grams": 200
+   },
+   {
+    "name": "peanuts, chopped",
+    "qty": 20,
+    "unit": "g",
+    "food": "peanuts",
+    "grams": 20
+   }
+  ],
+  "steps": [
+   "Fry the chicken in the sesame oil on high heat for 5 minutes, breaking it up.",
+   "Add the onion, pepper, mushrooms, garlic and ginger. Cook 4 minutes.",
+   "Stir in the soy sauce and honey and let it bubble until sticky.",
+   "Spoon into lettuce leaves and top with peanuts."
+  ],
+  "pack": {
+   "how": "either",
+   "days": 3,
+   "tip": "Carry the filling in a box and the leaves in a bag."
+  },
+  "macros": {
+   "kcal": 360,
+   "protein": 43,
+   "carbs": 19,
+   "fat": 13,
+   "fiber": 4
+  }
+ },
+ "garlic-shrimp": {
+  "serves": 2,
+  "minutes": 25,
+  "ingredients": [
+   {
+    "name": "peeled shrimp",
+    "qty": 400,
+    "unit": "g",
+    "food": "shrimp",
+    "grams": 400
+   },
+   {
+    "name": "cauliflower, in florets",
+    "qty": 600,
+    "unit": "g",
+    "food": "cauliflower",
+    "grams": 600
+   },
+   {
+    "name": "tomatoes, chopped",
+    "qty": 200,
+    "unit": "g",
+    "food": "tomato",
+    "grams": 200
+   },
+   {
+    "name": "garlic, sliced",
+    "qty": 4,
+    "unit": "cloves",
+    "food": "garlic",
+    "grams": 12
+   },
+   {
+    "name": "low-fat Greek yogurt",
+    "qty": 100,
+    "unit": "g",
+    "food": "greek-yogurt-2",
+    "grams": 100
+   },
+   {
+    "name": "olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 13.5
+   },
+   {
+    "name": "butter",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "butter",
+    "grams": 14
+   },
+   {
+    "name": "lemon juice",
+    "qty": 2,
+    "unit": "tbsp",
+    "food": "lemon-juice",
+    "grams": 30
+   },
+   {
+    "name": "chili flakes, parsley, salt and black pepper"
+   }
+  ],
+  "steps": [
+   "Boil the cauliflower for 10 minutes, until very soft. Drain well and blend with the yogurt, salt and pepper into a smooth mash.",
+   "Cook the garlic and chili in the oil and butter for 1 minute. Add the shrimp and cook 2 minutes a side, until pink.",
+   "Add the tomatoes and lemon for 2 minutes.",
+   "Spoon the shrimp and juices over the mash. Finish with parsley."
+  ],
+  "macros": {
+   "kcal": 420,
+   "protein": 52,
+   "carbs": 24,
+   "fat": 16,
+   "fiber": 7
+  }
+ },
+ "beef-broccoli": {
+  "serves": 3,
+  "minutes": 25,
+  "ingredients": [
+   {
+    "name": "lean steak, in thin strips",
+    "qty": 500,
+    "unit": "g",
+    "food": "flank-steak",
+    "grams": 500
+   },
+   {
+    "name": "broccoli, in florets",
+    "qty": 600,
+    "unit": "g",
+    "food": "broccoli",
+    "grams": 600
+   },
+   {
+    "name": "rice",
+    "qty": 120,
+    "unit": "g",
+    "food": "rice",
+    "grams": 120
+   },
+   {
+    "name": "soy sauce",
+    "qty": 4,
+    "unit": "tbsp",
+    "food": "soy-sauce",
+    "grams": 64
+   },
+   {
+    "name": "honey",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "honey",
+    "grams": 21
+   },
+   {
+    "name": "cornstarch",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "cornstarch",
+    "grams": 8
+   },
+   {
+    "name": "garlic, crushed",
+    "qty": 3,
+    "unit": "cloves",
+    "food": "garlic",
+    "grams": 9
+   },
+   {
+    "name": "grated ginger",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "ginger",
+    "grams": 10
+   },
+   {
+    "name": "oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "oil",
+    "grams": 13.5
+   },
+   {
+    "name": "sesame oil",
+    "qty": 1,
+    "unit": "tsp",
+    "food": "sesame-oil",
+    "grams": 5
+   }
+  ],
+  "steps": [
+   "Cook the rice. Toss the beef with the cornstarch and 1 tablespoon of the soy sauce.",
+   "Steam the broccoli with a splash of water in a covered pan for 3 minutes. Set aside.",
+   "Sear the beef in the oil on very high heat for 2 minutes. Add the garlic and ginger for 30 seconds.",
+   "Add the rest of the soy sauce, the honey and 100 ml of water. Return the broccoli and toss until glossy. Finish with sesame oil."
+  ],
+  "pack": {
+   "how": "heat",
+   "days": 3,
+   "tip": "Slightly undercook the broccoli. The microwave does the rest."
+  },
+  "macros": {
+   "kcal": 570,
+   "protein": 47,
+   "carbs": 56,
+   "fat": 18,
+   "fiber": 6
+  }
+ },
+ "cottage-bowl": {
+  "serves": 1,
+  "minutes": 5,
+  "ingredients": [
+   {
+    "name": "low-fat cottage cheese",
+    "qty": 250,
+    "unit": "g",
+    "food": "cottage",
+    "grams": 250
+   },
+   {
+    "name": "small banana, sliced",
+    "qty": 1,
+    "food": "banana",
+    "grams": 90
+   },
+   {
+    "name": "blueberries",
+    "qty": 80,
+    "unit": "g",
+    "food": "blueberries",
+    "grams": 80
+   },
+   {
+    "name": "almonds, chopped",
+    "qty": 10,
+    "unit": "g",
+    "food": "almonds",
+    "grams": 10
+   },
+   {
+    "name": "cinnamon"
+   }
+  ],
+  "steps": [
+   "Spoon the cottage cheese into a bowl.",
+   "Add the banana, blueberries and almonds, and dust with cinnamon."
+  ],
+  "pack": {
+   "how": "cold",
+   "days": 1,
+   "tip": "Slice the banana at work so it does not brown."
+  },
+  "macros": {
+   "kcal": 390,
+   "protein": 30,
+   "carbs": 46,
+   "fat": 11,
+   "fiber": 6
+  }
+ },
+ "tilapia-kezbara": {
+  "serves": 2,
+  "minutes": 25,
+  "ingredients": [
+   {
+    "name": "tilapia or other white fish fillets",
+    "qty": 400,
+    "unit": "g",
+    "food": "tilapia",
+    "grams": 400
+   },
+   {
+    "name": "fresh coriander",
+    "qty": 40,
+    "unit": "g",
+    "food": "coriander",
+    "grams": 40
+   },
+   {
+    "name": "garlic",
+    "qty": 3,
+    "unit": "cloves",
+    "food": "garlic",
+    "grams": 9
+   },
+   {
+    "name": "lemon juice",
+    "qty": 3,
+    "unit": "tbsp",
+    "food": "lemon-juice",
+    "grams": 45
+   },
+   {
+    "name": "low-fat Greek yogurt",
+    "qty": 80,
+    "unit": "g",
+    "food": "greek-yogurt-2",
+    "grams": 80
+   },
+   {
+    "name": "olive oil",
+    "qty": 2,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 27
+   },
+   {
+    "name": "zucchini, in cubes",
+    "qty": 2,
+    "food": "zucchini",
+    "grams": 400
+   },
+   {
+    "name": "sweetcorn, drained",
+    "qty": 150,
+    "unit": "g",
+    "food": "corn-can",
+    "grams": 150
+   },
+   {
+    "name": "green chili, optional",
+    "qty": 1,
+    "food": "chili-pepper",
+    "grams": 10
+   },
+   {
+    "name": "cumin, salt and black pepper"
+   }
+  ],
+  "steps": [
+   "Blend the coriander, garlic, lemon, yogurt, chili and half the oil into a green sauce. Salt it.",
+   "Sauté the zucchini and corn in 1 teaspoon of oil for 8 minutes, with a pinch of cumin.",
+   "Pat the fish dry and season. Cook in the rest of the oil for 3 minutes a side, until it flakes.",
+   "Spoon the sauce over the fish and serve with the vegetables."
+  ],
+  "macros": {
+   "kcal": 440,
+   "protein": 49,
+   "carbs": 23,
+   "fat": 19,
+   "fiber": 4
+  }
+ },
+ "protein-shake": {
+  "serves": 1,
+  "minutes": 5,
+  "ingredients": [
+   {
+    "name": "low-fat milk",
+    "qty": 300,
+    "unit": "ml",
+    "food": "milk-1",
+    "grams": 300
+   },
+   {
+    "name": "frozen banana",
+    "qty": 1,
+    "food": "banana",
+    "grams": 120
+   },
+   {
+    "name": "chocolate whey protein",
+    "qty": 30,
+    "unit": "g",
+    "food": "whey",
+    "grams": 30
+   },
+   {
+    "name": "peanut butter",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "peanut-butter",
+    "grams": 16
+   },
+   {
+    "name": "cocoa powder",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "cocoa",
+    "grams": 5
+   },
+   {
+    "name": "ice cubes"
+   }
+  ],
+  "steps": [
+   "Put everything in a blender with a handful of ice.",
+   "Blend for a minute, until thick and smooth."
+  ],
+  "pack": {
+   "how": "cold",
+   "days": 1,
+   "tip": "Carry it in a cold shaker and drink it the same day."
+  },
+  "macros": {
+   "kcal": 450,
+   "protein": 39,
+   "carbs": 51,
+   "fat": 13,
+   "fiber": 7
+  }
+ },
+ "steak-salad": {
+  "serves": 2,
+  "minutes": 25,
+  "ingredients": [
+   {
+    "name": "lean steak",
+    "qty": 350,
+    "unit": "g",
+    "food": "sirloin",
+    "grams": 350
+   },
+   {
+    "name": "mixed lettuce",
+    "qty": 250,
+    "unit": "g",
+    "food": "romaine",
+    "grams": 250
+   },
+   {
+    "name": "cherry tomatoes, halved",
+    "qty": 200,
+    "unit": "g",
+    "food": "tomato",
+    "grams": 200
+   },
+   {
+    "name": "sweetcorn, drained",
+    "qty": 150,
+    "unit": "g",
+    "food": "corn-can",
+    "grams": 150
+   },
+   {
+    "name": "avocado, sliced",
+    "qty": 0.5,
+    "food": "avocado",
+    "grams": 75
+   },
+   {
+    "name": "red onion, thinly sliced",
+    "qty": 0.5,
+    "food": "onion",
+    "grams": 50
+   },
+   {
+    "name": "olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 13.5
+   },
+   {
+    "name": "lime juice",
+    "qty": 2,
+    "unit": "tbsp",
+    "food": "lime-juice",
+    "grams": 30
+   },
+   {
+    "name": "smoked paprika, cumin, salt and black pepper"
+   }
+  ],
+  "steps": [
+   "Rub the steak with paprika, cumin, salt and pepper. Leave it out of the fridge for 15 minutes.",
+   "Sear on very high heat for 3 minutes a side for medium. Rest 5 minutes, then slice across the grain.",
+   "Toss the lettuce, tomatoes, corn and onion with the oil, lime and salt.",
+   "Top with the steak and avocado."
+  ],
+  "macros": {
+   "kcal": 470,
+   "protein": 42,
+   "carbs": 26,
+   "fat": 24,
+   "fiber": 8
+  }
+ },
+ "tofu-bowl": {
+  "serves": 2,
+  "minutes": 35,
+  "ingredients": [
+   {
+    "name": "firm tofu, pressed, in cubes",
+    "qty": 500,
+    "unit": "g",
+    "food": "tofu",
+    "grams": 500
+   },
+   {
+    "name": "broccoli, in florets",
+    "qty": 500,
+    "unit": "g",
+    "food": "broccoli",
+    "grams": 500
+   },
+   {
+    "name": "brown rice",
+    "qty": 100,
+    "unit": "g",
+    "food": "brown-rice",
+    "grams": 100
+   },
+   {
+    "name": "soy sauce",
+    "qty": 3,
+    "unit": "tbsp",
+    "food": "soy-sauce",
+    "grams": 48
+   },
+   {
+    "name": "cornstarch",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "cornstarch",
+    "grams": 8
+   },
+   {
+    "name": "sesame oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "sesame-oil",
+    "grams": 13.5
+   },
+   {
+    "name": "honey",
+    "qty": 2,
+    "unit": "tsp",
+    "food": "honey",
+    "grams": 14
+   },
+   {
+    "name": "rice vinegar or lemon juice",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "lemon-juice",
+    "grams": 15
+   },
+   {
+    "name": "sesame seeds",
+    "qty": 1,
+    "unit": "tsp",
+    "food": "sesame",
+    "grams": 3
+   }
+  ],
+  "steps": [
+   "Cook the brown rice, about 25 minutes. Heat the oven to 210 °C.",
+   "Toss the tofu with 1 tablespoon of soy sauce, then the cornstarch and half the sesame oil. Bake 25 minutes, turning once.",
+   "Steam the broccoli for 4 minutes.",
+   "Mix the rest of the soy sauce and sesame oil with the honey and vinegar. Pour over the bowls and top with sesame."
+  ],
+  "pack": {
+   "how": "either",
+   "days": 4,
+   "tip": "Pack the sauce apart to keep the tofu crisp."
+  },
+  "macros": {
+   "kcal": 600,
+   "protein": 40,
+   "carbs": 69,
+   "fat": 21,
+   "fiber": 11
+  }
+ },
+ "turkey-zoodles": {
+  "serves": 3,
+  "minutes": 30,
+  "ingredients": [
+   {
+    "name": "lean minced turkey",
+    "qty": 500,
+    "unit": "g",
+    "food": "turkey-mince",
+    "grams": 500
+   },
+   {
+    "name": "zucchini, in noodles or ribbons",
+    "qty": 900,
+    "unit": "g",
+    "food": "zucchini",
+    "grams": 900
+   },
+   {
+    "name": "crushed tomatoes (400 g)",
+    "qty": 1,
+    "unit": "can",
+    "food": "crushed-tomatoes",
+    "grams": 400
+   },
+   {
+    "name": "onion, finely chopped",
+    "qty": 1,
+    "food": "onion",
+    "grams": 150
+   },
+   {
+    "name": "carrot, grated",
+    "qty": 1,
+    "food": "carrot",
+    "grams": 80
+   },
+   {
+    "name": "garlic, crushed",
+    "qty": 3,
+    "unit": "cloves",
+    "food": "garlic",
+    "grams": 9
+   },
+   {
+    "name": "tomato paste",
+    "qty": 2,
+    "unit": "tbsp",
+    "food": "tomato-paste",
+    "grams": 32
+   },
+   {
+    "name": "olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 13.5
+   },
+   {
+    "name": "parmesan, grated",
+    "qty": 30,
+    "unit": "g",
+    "food": "parmesan",
+    "grams": 30
+   },
+   {
+    "name": "oregano, chili flakes, salt and black pepper"
+   }
+  ],
+  "steps": [
+   "Brown the turkey in the oil. Add the onion, carrot and garlic and cook 5 minutes.",
+   "Stir in the tomato paste, tomatoes, oregano and chili. Simmer 15 minutes, until thick. Season.",
+   "Cook the zucchini noodles in a dry, very hot pan for 1 to 2 minutes only.",
+   "Spoon the sauce on top and finish with parmesan."
+  ],
+  "pack": {
+   "how": "heat",
+   "days": 3,
+   "tip": "Pack the zucchini raw under the hot sauce. It softens on its own."
+  },
+  "macros": {
+   "kcal": 470,
+   "protein": 41,
+   "carbs": 31,
+   "fat": 23,
+   "fiber": 8
+  }
+ },
+ "chia-pudding": {
+  "serves": 2,
+  "minutes": 10,
+  "ingredients": [
+   {
+    "name": "chia seeds",
+    "qty": 50,
+    "unit": "g",
+    "food": "chia",
+    "grams": 50
+   },
+   {
+    "name": "low-fat milk",
+    "qty": 300,
+    "unit": "ml",
+    "food": "milk-1",
+    "grams": 300
+   },
+   {
+    "name": "fat-free Greek yogurt",
+    "qty": 200,
+    "unit": "g",
+    "food": "greek-yogurt-0",
+    "grams": 200
+   },
+   {
+    "name": "vanilla whey protein",
+    "qty": 30,
+    "unit": "g",
+    "food": "whey",
+    "grams": 30
+   },
+   {
+    "name": "honey",
+    "qty": 1,
+    "unit": "tsp",
+    "food": "honey",
+    "grams": 7
+   },
+   {
+    "name": "mixed berries",
+    "qty": 150,
+    "unit": "g",
+    "food": "strawberries",
+    "grams": 150
+   }
+  ],
+  "steps": [
+   "Whisk the milk, yogurt, whey and honey until there are no lumps. Stir in the chia.",
+   "Wait 10 minutes, then stir again so it does not clump.",
+   "Divide between two jars and chill at least 3 hours. Top with berries."
+  ],
+  "pack": {
+   "how": "cold",
+   "days": 4,
+   "tip": "Two jars, two breakfasts or snacks."
+  },
+  "macros": {
+   "kcal": 330,
+   "protein": 32,
+   "carbs": 31,
+   "fat": 10,
+   "fiber": 11
+  }
+ },
+ "teriyaki-chicken": {
+  "serves": 3,
+  "minutes": 25,
+  "ingredients": [
+   {
+    "name": "skinless chicken thighs",
+    "qty": 600,
+    "unit": "g",
+    "food": "chicken-thigh",
+    "grams": 600
+   },
+   {
+    "name": "broccoli, in florets",
+    "qty": 250,
+    "unit": "g",
+    "food": "broccoli",
+    "grams": 250
+   },
+   {
+    "name": "cauliflower, in florets",
+    "qty": 250,
+    "unit": "g",
+    "food": "cauliflower",
+    "grams": 250
+   },
+   {
+    "name": "baby spinach",
+    "qty": 100,
+    "unit": "g",
+    "food": "spinach",
+    "grams": 100
+   },
+   {
+    "name": "soy sauce",
+    "qty": 5,
+    "unit": "tbsp",
+    "food": "soy-sauce",
+    "grams": 80
+   },
+   {
+    "name": "honey",
+    "qty": 2,
+    "unit": "tbsp",
+    "food": "honey",
+    "grams": 42
+   },
+   {
+    "name": "garlic, crushed",
+    "qty": 2,
+    "unit": "cloves",
+    "food": "garlic",
+    "grams": 6
+   },
+   {
+    "name": "grated ginger",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "ginger",
+    "grams": 10
+   },
+   {
+    "name": "cornstarch",
+    "qty": 2,
+    "unit": "tsp",
+    "food": "cornstarch",
+    "grams": 6
+   },
+   {
+    "name": "oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "oil",
+    "grams": 13.5
+   }
+  ],
+  "steps": [
+   "Mix the soy sauce, honey, garlic, ginger, cornstarch and 80 ml of water.",
+   "Cook the chicken in the oil for 6 minutes a side, until browned and cooked through.",
+   "Steam the broccoli and cauliflower for 5 minutes. Stir the spinach through at the end to wilt it.",
+   "Pour the sauce over the chicken and let it bubble 2 minutes, until sticky. Serve on the greens."
+  ],
+  "pack": {
+   "how": "heat",
+   "days": 4,
+   "tip": "Add rice if it is a training day."
+  },
+  "macros": {
+   "kcal": 410,
+   "protein": 47,
+   "carbs": 27,
+   "fat": 14,
+   "fiber": 5
+  }
+ },
+ "egg-rocca-salad": {
+  "serves": 1,
+  "minutes": 15,
+  "ingredients": [
+   {
+    "name": "eggs",
+    "qty": 3,
+    "food": "egg",
+    "grams": 150
+   },
+   {
+    "name": "rocca",
+    "qty": 80,
+    "unit": "g",
+    "food": "arugula",
+    "grams": 80
+   },
+   {
+    "name": "small carrot, sliced",
+    "qty": 1,
+    "food": "carrot",
+    "grams": 60
+   },
+   {
+    "name": "cooked beetroot, in cubes",
+    "qty": 100,
+    "unit": "g",
+    "food": "beet",
+    "grams": 100
+   },
+   {
+    "name": "low-fat cottage cheese",
+    "qty": 100,
+    "unit": "g",
+    "food": "cottage",
+    "grams": 100
+   },
+   {
+    "name": "olive oil",
+    "qty": 1,
+    "unit": "tsp",
+    "food": "olive-oil",
+    "grams": 5
+   },
+   {
+    "name": "balsamic vinegar",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "balsamic",
+    "grams": 16
+   },
+   {
+    "name": "salt and black pepper"
+   }
+  ],
+  "steps": [
+   "Boil the eggs for 8 minutes. Cool, peel and quarter them.",
+   "Toss the rocca, carrot and beetroot with the oil, vinegar, salt and pepper.",
+   "Top with the cottage cheese and eggs."
+  ],
+  "pack": {
+   "how": "cold",
+   "days": 2,
+   "tip": "Peel the eggs the night before and keep them whole."
+  },
+  "macros": {
+   "kcal": 440,
+   "protein": 34,
+   "carbs": 27,
+   "fat": 22,
+   "fiber": 6
+  }
+ },
+ "chicken-sweet-potato": {
+  "serves": 3,
+  "minutes": 40,
+  "ingredients": [
+   {
+    "name": "chicken breast, in thin fillets",
+    "qty": 600,
+    "unit": "g",
+    "food": "chicken-breast",
+    "grams": 600
+   },
+   {
+    "name": "sweet potatoes, in wedges",
+    "qty": 600,
+    "unit": "g",
+    "food": "sweet-potato",
+    "grams": 600
+   },
+   {
+    "name": "carrots, in sticks",
+    "qty": 2,
+    "food": "carrot",
+    "grams": 150
+   },
+   {
+    "name": "red peppers, in strips",
+    "qty": 2,
+    "food": "red-pepper",
+    "grams": 300
+   },
+   {
+    "name": "olive oil",
+    "qty": 2,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 27
+   },
+   {
+    "name": "garlic, crushed",
+    "qty": 2,
+    "unit": "cloves",
+    "food": "garlic",
+    "grams": 6
+   },
+   {
+    "name": "paprika, za3tar, salt and black pepper"
+   }
+  ],
+  "steps": [
+   "Heat the oven to 210 °C. Toss the sweet potatoes, carrots and peppers with half the oil, salt and paprika. Roast 15 minutes.",
+   "Rub the chicken with the rest of the oil, garlic, za3tar, paprika, salt and pepper.",
+   "Add the chicken to the tray and roast 18 to 20 minutes more, until cooked through.",
+   "Rest 5 minutes, then divide into boxes."
+  ],
+  "pack": {
+   "how": "heat",
+   "days": 4,
+   "tip": "The classic gym box. Three lunches from one tray."
+  },
+  "macros": {
+   "kcal": 540,
+   "protein": 50,
+   "carbs": 52,
+   "fat": 15,
+   "fiber": 10
+  }
+ },
+ "shrimp-slaw": {
+  "serves": 2,
+  "minutes": 20,
+  "ingredients": [
+   {
+    "name": "peeled shrimp",
+    "qty": 350,
+    "unit": "g",
+    "food": "shrimp",
+    "grams": 350
+   },
+   {
+    "name": "white cabbage, finely shredded",
+    "qty": 250,
+    "unit": "g",
+    "food": "cabbage",
+    "grams": 250
+   },
+   {
+    "name": "carrots, in thin strips",
+    "qty": 2,
+    "food": "carrot",
+    "grams": 150
+   },
+   {
+    "name": "cucumber, in thin strips",
+    "qty": 1,
+    "food": "cucumber",
+    "grams": 150
+   },
+   {
+    "name": "mint and coriander",
+    "qty": 20,
+    "unit": "g",
+    "food": "mint",
+    "grams": 20
+   },
+   {
+    "name": "peanuts, chopped",
+    "qty": 25,
+    "unit": "g",
+    "food": "peanuts",
+    "grams": 25
+   },
+   {
+    "name": "lime juice",
+    "qty": 3,
+    "unit": "tbsp",
+    "food": "lime-juice",
+    "grams": 45
+   },
+   {
+    "name": "fish sauce or soy sauce",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "soy-sauce",
+    "grams": 16
+   },
+   {
+    "name": "honey",
+    "qty": 2,
+    "unit": "tsp",
+    "food": "honey",
+    "grams": 14
+   },
+   {
+    "name": "red chili, sliced",
+    "qty": 1,
+    "food": "chili-pepper",
+    "grams": 10
+   }
+  ],
+  "steps": [
+   "Boil the shrimp in salted water for 2 minutes, until pink. Drain and cool in cold water.",
+   "Whisk the lime, fish sauce, honey and chili.",
+   "Toss the cabbage, carrots, cucumber and herbs with the dressing.",
+   "Top with the shrimp and peanuts."
+  ],
+  "pack": {
+   "how": "cold",
+   "days": 1,
+   "tip": "Keep it cold with an ice pack and eat it the same day."
+  },
+  "macros": {
+   "kcal": 330,
+   "protein": 42,
+   "carbs": 29,
+   "fat": 8,
+   "fiber": 8
+  }
+ },
+ "chicken-corn-stew": {
+  "serves": 4,
+  "minutes": 40,
+  "ingredients": [
+   {
+    "name": "chicken breast",
+    "qty": 600,
+    "unit": "g",
+    "food": "chicken-breast",
+    "grams": 600
+   },
+   {
+    "name": "white beans, drained (250 g)",
+    "qty": 1,
+    "unit": "can",
+    "food": "white-beans",
+    "grams": 250
+   },
+   {
+    "name": "sweetcorn, drained",
+    "qty": 250,
+    "unit": "g",
+    "food": "corn-can",
+    "grams": 250
+   },
+   {
+    "name": "crushed tomatoes (400 g)",
+    "qty": 1,
+    "unit": "can",
+    "food": "crushed-tomatoes",
+    "grams": 400
+   },
+   {
+    "name": "onion, chopped",
+    "qty": 1,
+    "food": "onion",
+    "grams": 150
+   },
+   {
+    "name": "green peppers, chopped",
+    "qty": 2,
+    "food": "green-pepper",
+    "grams": 240
+   },
+   {
+    "name": "celery sticks, chopped",
+    "qty": 2,
+    "food": "celery",
+    "grams": 80
+   },
+   {
+    "name": "garlic, crushed",
+    "qty": 3,
+    "unit": "cloves",
+    "food": "garlic",
+    "grams": 9
+   },
+   {
+    "name": "olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 13.5
+   },
+   {
+    "name": "cumin, oregano, chili, salt and lime"
+   }
+  ],
+  "steps": [
+   "Soften the onion, peppers and celery in the oil for 6 minutes. Add the garlic and spices for 1 minute.",
+   "Add the tomatoes, whole chicken breasts and 600 ml of water. Simmer 18 minutes.",
+   "Lift out the chicken, shred it and put it back with the beans and corn.",
+   "Simmer 5 minutes more. Season and finish with lime."
+  ],
+  "pack": {
+   "how": "heat",
+   "days": 4,
+   "tip": "Use a leak-proof jar or thermos."
+  },
+  "macros": {
+   "kcal": 390,
+   "protein": 43,
+   "carbs": 37,
+   "fat": 9,
+   "fiber": 8
+  }
+ },
+ "mjaddara": {
+  "serves": 4,
+  "minutes": 50,
+  "ingredients": [
+   {
+    "name": "brown lentils",
+    "qty": 250,
+    "unit": "g",
+    "food": "lentils",
+    "grams": 250
+   },
+   {
+    "name": "rice, rinsed",
+    "qty": 150,
+    "unit": "g",
+    "food": "rice",
+    "grams": 150
+   },
+   {
+    "name": "large onions, sliced",
+    "qty": 3,
+    "food": "onion",
+    "grams": 500
+   },
+   {
+    "name": "olive oil",
+    "qty": 4,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 54
+   },
+   {
+    "name": "cumin",
+    "qty": 1,
+    "unit": "tsp"
+   },
+   {
+    "name": "salt"
+   }
+  ],
+  "steps": [
+   "Fry the onions in the oil on medium heat for 20 to 25 minutes, until deep brown. Lift out half to crisp on paper.",
+   "Boil the lentils in 1.2 litres of water for 15 minutes.",
+   "Add the rice, cumin, salt and the other half of the onions with their oil. Cover and cook on low for 18 minutes.",
+   "Rest 5 minutes and top with the crispy onions."
+  ],
+  "pack": {
+   "how": "either",
+   "days": 4,
+   "tip": "Classic office lunch. Take yogurt or salad with it."
+  },
+  "macros": {
+   "kcal": 530,
+   "protein": 19,
+   "carbs": 81,
+   "fat": 15,
+   "fiber": 9
+  }
+ },
+ "moussaka": {
+  "serves": 4,
+  "minutes": 55,
+  "ingredients": [
+   {
+    "name": "eggplant, in cubes",
+    "qty": 900,
+    "unit": "g",
+    "food": "eggplant",
+    "grams": 900
+   },
+   {
+    "name": "chickpeas, drained (240 g)",
+    "qty": 1,
+    "unit": "can",
+    "food": "chickpeas",
+    "grams": 240
+   },
+   {
+    "name": "crushed tomatoes (400 g)",
+    "qty": 1,
+    "unit": "can",
+    "food": "crushed-tomatoes",
+    "grams": 400
+   },
+   {
+    "name": "onions, sliced",
+    "qty": 2,
+    "food": "onion",
+    "grams": 300
+   },
+   {
+    "name": "garlic",
+    "qty": 6,
+    "unit": "cloves",
+    "food": "garlic",
+    "grams": 18
+   },
+   {
+    "name": "olive oil",
+    "qty": 4,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 54
+   },
+   {
+    "name": "dried mint, chili flakes and salt"
+   }
+  ],
+  "steps": [
+   "Toss the eggplant with half the oil and salt. Roast at 220 °C for 25 minutes, until golden.",
+   "Soften the onions and whole garlic in the rest of the oil for 10 minutes.",
+   "Add the tomatoes, chickpeas and a cup of water. Simmer 10 minutes.",
+   "Fold in the eggplant and simmer 10 minutes more. Finish with mint and let it cool a little."
+  ],
+  "pack": {
+   "how": "either",
+   "days": 4,
+   "tip": "Best at room temperature, with bread."
+  },
+  "macros": {
+   "kcal": 330,
+   "protein": 9,
+   "carbs": 43,
+   "fat": 16,
+   "fiber": 14
+  }
+ },
+ "loubieh": {
+  "serves": 4,
+  "minutes": 45,
+  "ingredients": [
+   {
+    "name": "green beans, trimmed and halved",
+    "qty": 750,
+    "unit": "g",
+    "food": "green-beans",
+    "grams": 750
+   },
+   {
+    "name": "crushed tomatoes (400 g)",
+    "qty": 1,
+    "unit": "can",
+    "food": "crushed-tomatoes",
+    "grams": 400
+   },
+   {
+    "name": "large onion, chopped",
+    "qty": 1,
+    "food": "onion",
+    "grams": 200
+   },
+   {
+    "name": "garlic, sliced",
+    "qty": 6,
+    "unit": "cloves",
+    "food": "garlic",
+    "grams": 18
+   },
+   {
+    "name": "olive oil",
+    "qty": 4,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 54
+   },
+   {
+    "name": "salt, black pepper and a pinch of 7 spices"
+   }
+  ],
+  "steps": [
+   "Soften the onion and garlic in the oil for 6 minutes.",
+   "Add the beans and stir for 5 minutes, until they turn bright green.",
+   "Add the tomatoes, half a cup of water, salt and spices. Cover and cook on low for 30 minutes, until very tender.",
+   "Cool to room temperature and eat with bread."
+  ],
+  "pack": {
+   "how": "either",
+   "days": 4,
+   "tip": "Meant to be eaten cool, so no microwave needed."
+  },
+  "macros": {
+   "kcal": 240,
+   "protein": 6,
+   "carbs": 27,
+   "fat": 14,
+   "fiber": 8
+  }
+ },
+ "lentil-soup": {
+  "serves": 4,
+  "minutes": 35,
+  "ingredients": [
+   {
+    "name": "red lentils, rinsed",
+    "qty": 300,
+    "unit": "g",
+    "food": "red-lentils",
+    "grams": 300
+   },
+   {
+    "name": "onion, chopped",
+    "qty": 1,
+    "food": "onion",
+    "grams": 150
+   },
+   {
+    "name": "carrot, chopped",
+    "qty": 1,
+    "food": "carrot",
+    "grams": 100
+   },
+   {
+    "name": "small potato, chopped",
+    "qty": 1,
+    "food": "potato",
+    "grams": 120
+   },
+   {
+    "name": "olive oil",
+    "qty": 2,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 27
+   },
+   {
+    "name": "lemon juice",
+    "qty": 4,
+    "unit": "tbsp",
+    "food": "lemon-juice",
+    "grams": 60
+   },
+   {
+    "name": "cumin",
+    "qty": 2,
+    "unit": "tsp"
+   },
+   {
+    "name": "salt"
+   }
+  ],
+  "steps": [
+   "Soften the onion and carrot in the oil for 5 minutes. Stir in the cumin.",
+   "Add the lentils, potato and 1.5 litres of water. Simmer 25 minutes, until everything is soft.",
+   "Blend until smooth and season with salt. Add water if it is too thick.",
+   "Stir in the lemon just before serving."
+  ],
+  "pack": {
+   "how": "heat",
+   "days": 4,
+   "tip": "A thermos keeps it hot until lunch."
+  },
+  "macros": {
+   "kcal": 380,
+   "protein": 19,
+   "carbs": 60,
+   "fat": 9,
+   "fiber": 10
+  }
+ },
+ "quinoa-salad": {
+  "serves": 3,
+  "minutes": 30,
+  "ingredients": [
+   {
+    "name": "quinoa, rinsed",
+    "qty": 200,
+    "unit": "g",
+    "food": "quinoa",
+    "grams": 200
+   },
+   {
+    "name": "tomatoes, finely chopped",
+    "qty": 3,
+    "food": "tomato",
+    "grams": 350
+   },
+   {
+    "name": "small cucumbers, finely chopped",
+    "qty": 2,
+    "food": "cucumber",
+    "grams": 200
+   },
+   {
+    "name": "parsley, finely chopped",
+    "qty": 50,
+    "unit": "g",
+    "food": "parsley",
+    "grams": 50
+   },
+   {
+    "name": "mint, chopped",
+    "qty": 10,
+    "unit": "g",
+    "food": "mint",
+    "grams": 10
+   },
+   {
+    "name": "green onions, sliced",
+    "qty": 3,
+    "food": "scallion",
+    "grams": 45
+   },
+   {
+    "name": "olive oil",
+    "qty": 3,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 40
+   },
+   {
+    "name": "lemon juice",
+    "qty": 4,
+    "unit": "tbsp",
+    "food": "lemon-juice",
+    "grams": 60
+   },
+   {
+    "name": "salt and black pepper"
+   }
+  ],
+  "steps": [
+   "Cook the quinoa in 400 ml of water for 15 minutes. Rest covered for 5 minutes, then spread it out to cool.",
+   "Mix the oil, lemon, salt and pepper in a large bowl.",
+   "Add the quinoa, vegetables and herbs, and toss."
+  ],
+  "pack": {
+   "how": "cold",
+   "days": 3,
+   "tip": "Holds its crunch for days."
+  },
+  "macros": {
+   "kcal": 410,
+   "protein": 12,
+   "carbs": 54,
+   "fat": 18,
+   "fiber": 8
+  }
+ },
+ "tawouk": {
+  "serves": 4,
+  "minutes": 35,
+  "ingredients": [
+   {
+    "name": "chicken breast, in cubes",
+    "qty": 800,
+    "unit": "g",
+    "food": "chicken-breast",
+    "grams": 800
+   },
+   {
+    "name": "low-fat yogurt",
+    "qty": 150,
+    "unit": "g",
+    "food": "yogurt-low",
+    "grams": 150
+   },
+   {
+    "name": "tomato paste",
+    "qty": 2,
+    "unit": "tbsp",
+    "food": "tomato-paste",
+    "grams": 32
+   },
+   {
+    "name": "lemon juice",
+    "qty": 3,
+    "unit": "tbsp",
+    "food": "lemon-juice",
+    "grams": 45
+   },
+   {
+    "name": "olive oil",
+    "qty": 2,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 27
+   },
+   {
+    "name": "garlic, crushed",
+    "qty": 6,
+    "unit": "cloves",
+    "food": "garlic",
+    "grams": 18
+   },
+   {
+    "name": "paprika",
+    "qty": 1,
+    "unit": "tsp"
+   },
+   {
+    "name": "salt and white pepper"
+   }
+  ],
+  "steps": [
+   "Mix everything except the chicken. Stir in the chicken and leave it at least 1 hour, or overnight in the fridge.",
+   "Thread onto skewers.",
+   "Grill on high heat for 10 to 12 minutes, turning, until charred at the edges and cooked through.",
+   "Rest 3 minutes. Serve with bread, pickles and salad."
+  ],
+  "pack": {
+   "how": "either",
+   "days": 3,
+   "tip": "Take it off the skewers and pack it with cabbage and pickles."
+  },
+  "macros": {
+   "kcal": 340,
+   "protein": 48,
+   "carbs": 6,
+   "fat": 13,
+   "fiber": 0
+  }
+ },
+ "salmon": {
+  "serves": 2,
+  "minutes": 25,
+  "ingredients": [
+   {
+    "name": "salmon, 2 fillets",
+    "qty": 300,
+    "unit": "g",
+    "food": "salmon",
+    "grams": 300
+   },
+   {
+    "name": "asparagus or green beans",
+    "qty": 250,
+    "unit": "g",
+    "food": "asparagus",
+    "grams": 250
+   },
+   {
+    "name": "baby potatoes, halved",
+    "qty": 350,
+    "unit": "g",
+    "food": "potato",
+    "grams": 350
+   },
+   {
+    "name": "olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 13.5
+   },
+   {
+    "name": "low-fat Greek yogurt",
+    "qty": 100,
+    "unit": "g",
+    "food": "greek-yogurt-2",
+    "grams": 100
+   },
+   {
+    "name": "lemon",
+    "qty": 1,
+    "food": "lemon-juice",
+    "grams": 30
+   },
+   {
+    "name": "dill, salt and black pepper"
+   }
+  ],
+  "steps": [
+   "Boil the potatoes for 15 minutes, until tender.",
+   "Pat the salmon dry, season, and cook skin side down in half the oil for 5 minutes. Flip and cook 2 minutes more.",
+   "Cook the asparagus in the same pan with the rest of the oil for 4 minutes.",
+   "Mix the yogurt with dill, lemon and salt, and spoon it over the fish."
+  ],
+  "macros": {
+   "kcal": 570,
+   "protein": 42,
+   "carbs": 38,
+   "fat": 28,
+   "fiber": 6
+  }
+ },
+ "shakshuka": {
+  "serves": 2,
+  "minutes": 25,
+  "ingredients": [
+   {
+    "name": "eggs",
+    "qty": 5,
+    "food": "egg",
+    "grams": 250
+   },
+   {
+    "name": "crushed tomatoes (400 g)",
+    "qty": 1,
+    "unit": "can",
+    "food": "crushed-tomatoes",
+    "grams": 400
+   },
+   {
+    "name": "red pepper, chopped",
+    "qty": 1,
+    "food": "red-pepper",
+    "grams": 150
+   },
+   {
+    "name": "onion, chopped",
+    "qty": 1,
+    "food": "onion",
+    "grams": 120
+   },
+   {
+    "name": "garlic, crushed",
+    "qty": 3,
+    "unit": "cloves",
+    "food": "garlic",
+    "grams": 9
+   },
+   {
+    "name": "olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 13.5
+   },
+   {
+    "name": "whole-wheat pitas",
+    "qty": 2,
+    "unit": "small",
+    "food": "ww-pita",
+    "grams": 120
+   },
+   {
+    "name": "cumin, paprika, chili, salt and coriander"
+   }
+  ],
+  "steps": [
+   "Soften the onion and pepper in the oil for 8 minutes. Add the garlic and spices for 1 minute.",
+   "Add the tomatoes and salt. Simmer 8 minutes, until thick.",
+   "Make small wells and crack in the eggs. Cover and cook on low for 5 minutes, until the whites are set.",
+   "Top with coriander and eat with the bread."
+  ],
+  "macros": {
+   "kcal": 510,
+   "protein": 27,
+   "carbs": 61,
+   "fat": 21,
+   "fiber": 10
+  }
+ },
+ "fasoulia": {
+  "serves": 5,
+  "minutes": 75,
+  "ingredients": [
+   {
+    "name": "lean stewing beef, in cubes",
+    "qty": 500,
+    "unit": "g",
+    "food": "beef-stew",
+    "grams": 500
+   },
+   {
+    "name": "white beans, drained (500 g)",
+    "qty": 2,
+    "unit": "cans",
+    "food": "white-beans",
+    "grams": 500
+   },
+   {
+    "name": "crushed tomatoes (400 g)",
+    "qty": 1,
+    "unit": "can",
+    "food": "crushed-tomatoes",
+    "grams": 400
+   },
+   {
+    "name": "tomato paste",
+    "qty": 2,
+    "unit": "tbsp",
+    "food": "tomato-paste",
+    "grams": 32
+   },
+   {
+    "name": "large onion, chopped",
+    "qty": 1,
+    "food": "onion",
+    "grams": 200
+   },
+   {
+    "name": "garlic, crushed",
+    "qty": 5,
+    "unit": "cloves",
+    "food": "garlic",
+    "grams": 15
+   },
+   {
+    "name": "fresh coriander, chopped",
+    "qty": 20,
+    "unit": "g",
+    "food": "coriander",
+    "grams": 20
+   },
+   {
+    "name": "olive oil",
+    "qty": 2,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 27
+   },
+   {
+    "name": "rice, to serve",
+    "qty": 250,
+    "unit": "g",
+    "food": "rice",
+    "grams": 250
+   },
+   {
+    "name": "7 spices, salt and black pepper"
+   }
+  ],
+  "steps": [
+   "Brown the beef in half the oil. Add the onion and cook until soft.",
+   "Add the tomato paste, tomatoes, spices, salt and 700 ml of water. Cover and simmer 45 minutes, until the beef is tender.",
+   "Add the beans and simmer 10 minutes. Cook the rice.",
+   "Fry the garlic and coriander in the rest of the oil for 1 minute and stir it in."
+  ],
+  "pack": {
+   "how": "heat",
+   "days": 3,
+   "tip": "Pack the rice next to it, not under it."
+  },
+  "macros": {
+   "kcal": 520,
+   "protein": 35,
+   "carbs": 73,
+   "fat": 11,
+   "fiber": 8
+  }
+ },
+ "daoud-basha": {
+  "serves": 4,
+  "minutes": 45,
+  "ingredients": [
+   {
+    "name": "lean minced beef",
+    "qty": 500,
+    "unit": "g",
+    "food": "beef-lean",
+    "grams": 500
+   },
+   {
+    "name": "onions, one grated and one sliced",
+    "qty": 2,
+    "food": "onion",
+    "grams": 300
+   },
+   {
+    "name": "crushed tomatoes (800 g)",
+    "qty": 2,
+    "unit": "cans",
+    "food": "crushed-tomatoes",
+    "grams": 800
+   },
+   {
+    "name": "pomegranate molasses",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "molasses",
+    "grams": 20
+   },
+   {
+    "name": "pine nuts",
+    "qty": 25,
+    "unit": "g",
+    "food": "pine-nuts",
+    "grams": 25
+   },
+   {
+    "name": "olive oil",
+    "qty": 2,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 27
+   },
+   {
+    "name": "rice, to serve",
+    "qty": 200,
+    "unit": "g",
+    "food": "rice",
+    "grams": 200
+   },
+   {
+    "name": "parsley, chopped",
+    "qty": 20,
+    "unit": "g",
+    "food": "parsley",
+    "grams": 20
+   },
+   {
+    "name": "7 spices, cinnamon, salt and black pepper"
+   }
+  ],
+  "steps": [
+   "Mix the beef with the grated onion, parsley, 7 spices, salt and pepper. Roll into small balls.",
+   "Toast the pine nuts in the oil and set aside. Brown the meatballs in the same oil and take them out.",
+   "Soften the sliced onion, then add the tomatoes, cinnamon and pomegranate molasses. Simmer 10 minutes.",
+   "Return the meatballs and simmer 15 minutes. Serve over rice with the pine nuts."
+  ],
+  "pack": {
+   "how": "heat",
+   "days": 3,
+   "tip": "Freezes well, sauce and all."
+  },
+  "macros": {
+   "kcal": 580,
+   "protein": 35,
+   "carbs": 66,
+   "fat": 21,
+   "fiber": 6
+  }
+ },
+ "caesar": {
+  "serves": 2,
+  "minutes": 25,
+  "ingredients": [
+   {
+    "name": "chicken breast",
+    "qty": 400,
+    "unit": "g",
+    "food": "chicken-breast",
+    "grams": 400
+   },
+   {
+    "name": "romaine lettuce, chopped",
+    "qty": 1,
+    "unit": "head",
+    "food": "romaine",
+    "grams": 300
+   },
+   {
+    "name": "low-fat Greek yogurt",
+    "qty": 100,
+    "unit": "g",
+    "food": "greek-yogurt-2",
+    "grams": 100
+   },
+   {
+    "name": "parmesan, grated",
+    "qty": 30,
+    "unit": "g",
+    "food": "parmesan",
+    "grams": 30
+   },
+   {
+    "name": "whole-wheat bread, in cubes",
+    "qty": 1,
+    "unit": "slice",
+    "food": "ww-bread",
+    "grams": 40
+   },
+   {
+    "name": "olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 13.5
+   },
+   {
+    "name": "lemon juice",
+    "qty": 2,
+    "unit": "tbsp",
+    "food": "lemon-juice",
+    "grams": 30
+   },
+   {
+    "name": "mustard",
+    "qty": 1,
+    "unit": "tsp",
+    "food": "mustard",
+    "grams": 5
+   },
+   {
+    "name": "garlic, crushed",
+    "qty": 1,
+    "unit": "clove",
+    "food": "garlic",
+    "grams": 3
+   },
+   {
+    "name": "salt and black pepper"
+   }
+  ],
+  "steps": [
+   "Season the chicken and cook it in half the oil for 6 minutes a side. Rest and slice.",
+   "Toast the bread cubes in the same pan with the rest of the oil until crisp.",
+   "Whisk the yogurt, half the parmesan, lemon, mustard, garlic and pepper. This is a lighter Caesar dressing.",
+   "Toss the lettuce with the dressing. Top with chicken, croutons and the rest of the parmesan."
+  ],
+  "pack": {
+   "how": "cold",
+   "days": 2,
+   "tip": "Dressing and croutons go in last."
+  },
+  "macros": {
+   "kcal": 480,
+   "protein": 59,
+   "carbs": 19,
+   "fat": 18,
+   "fiber": 5
+  }
+ },
+ "kafta": {
+  "serves": 4,
+  "minutes": 25,
+  "ingredients": [
+   {
+    "name": "lean minced beef",
+    "qty": 600,
+    "unit": "g",
+    "food": "beef-lean",
+    "grams": 600
+   },
+   {
+    "name": "onion, grated and squeezed",
+    "qty": 1,
+    "food": "onion",
+    "grams": 120
+   },
+   {
+    "name": "parsley, very finely chopped",
+    "qty": 50,
+    "unit": "g",
+    "food": "parsley",
+    "grams": 50
+   },
+   {
+    "name": "tomatoes, halved and grilled",
+    "qty": 2,
+    "food": "tomato",
+    "grams": 240
+   },
+   {
+    "name": "hummus, to serve",
+    "qty": 120,
+    "unit": "g",
+    "food": "hummus",
+    "grams": 120
+   },
+   {
+    "name": "olive oil",
+    "qty": 1,
+    "unit": "tbsp",
+    "food": "olive-oil",
+    "grams": 13.5
+   },
+   {
+    "name": "7 spices",
+    "qty": 2,
+    "unit": "tsp"
+   },
+   {
+    "name": "salt and black pepper"
+   }
+  ],
+  "steps": [
+   "Knead the beef, onion, parsley, spices and salt for 2 minutes, until sticky. Chill for 10 minutes.",
+   "Shape onto skewers or into flat fingers and brush with oil.",
+   "Grill on high heat for 8 to 10 minutes, turning, until cooked through. Grill the tomatoes next to them.",
+   "Serve with hummus and salad."
+  ],
+  "pack": {
+   "how": "either",
+   "days": 3,
+   "tip": "Good cold in a wrap with hummus."
+  },
+  "macros": {
+   "kcal": 360,
+   "protein": 35,
+   "carbs": 10,
+   "fat": 19,
+   "fiber": 3
+  }
+ }
+}
