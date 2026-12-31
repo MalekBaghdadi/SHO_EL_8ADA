@@ -3,7 +3,8 @@ import { dishById, dishes } from "../data/dishes";
 import type { Dish, WeekPlan } from "../types";
 import { EMPTY_FILTERS } from "../types";
 import { buildDeck, type Preferences } from "./engine";
-import { formatQty, isGymMeal, recipeOf, unitFor } from "./recipes";
+import { LIGHT_KCAL, PROTEINS } from "./labels";
+import { formatQty, isGymMeal, isWorkLunch, recipeOf, unitFor } from "./recipes";
 
 export const DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"];
 
@@ -26,50 +27,122 @@ const AISLES: { key: Aisle; label: string }[] = [
   { key: "pantry", label: "Cupboard" },
 ];
 
-/** Fill Monday to Friday. "batch" cooks twice: one dish for three days, another for two. */
-export function planWeek(plan: WeekPlan, prefs: Preferences): WeekPlan {
-  const ranked = buildDeck(dishes, { ...EMPTY_FILTERS, mode: "work" }, { ...prefs, exclude: new Set() }).filter(
-    (d) => !plan.gymOnly || isGymMeal(d),
-  );
-  const keeps = (d: Dish) => recipeOf(d.id)!.pack!.days;
-  const fresh = ranked.filter((d) => !plan.days.includes(d.id));
-  const pool = fresh.length >= 8 ? fresh : ranked;
+/** How the dishes are spread over the week, longest run first: 3 dishes → Mon–Tue, Wed–Thu, Fri. */
+const RUNS: Record<number, number[]> = { 1: [5], 2: [3, 2], 3: [2, 2, 1], 4: [2, 1, 1, 1], 5: [1, 1, 1, 1, 1] };
+export const MEAL_COUNTS = [1, 2, 3, 4, 5];
+export const runsFor = (meals: number) => RUNS[meals] ?? RUNS[3];
 
-  let days: (string | null)[];
-  if (plan.style === "batch") {
-    const first = pool.find((d) => keeps(d) >= 3)!;
-    const rest = pool.filter((d) => d !== first && keeps(d) >= 2);
-    const second = rest.find((d) => d.protein[0] !== first.protein[0]) ?? rest[0];
-    days = [first.id, first.id, first.id, second.id, second.id];
-  } else {
-    const picked: Dish[] = [];
-    while (picked.length < 5) {
-      const left = pool.filter((d) => !picked.includes(d));
-      const prev = picked.at(-1);
-      picked.push(left.find((d) => d.protein[0] !== prev?.protein[0]) ?? left[0]);
-    }
-    days = picked.map((d) => d.id);
+/** One dish for all five days is cooked twice, so it only has to last three. */
+const mustKeep = (run: number) => Math.min(run, 3);
+const keeps = (d: Dish) => recipeOf(d.id)?.pack?.days ?? 1;
+
+/** Every work lunch that respects the wizard answers. */
+export function lunchesFor(plan: WeekPlan): Dish[] {
+  return dishes.filter((d) => {
+    if (!isWorkLunch(d) || !d.protein.every((p) => plan.eat.includes(p))) return false;
+    const r = recipeOf(d.id)!;
+    if (plan.goal === "protein" && !isGymMeal(d)) return false;
+    if (plan.goal === "light" && r.macros.kcal > LIGHT_KCAL) return false;
+    if (!plan.microwave && r.pack!.how === "heat") return false;
+    return plan.maxMinutes === null || r.minutes <= plan.maxMinutes;
+  });
+}
+
+/** Are there enough lunches, and do they last long enough, for this many different meals? */
+export const canPlan = (plan: WeekPlan, lunches = lunchesFor(plan)) =>
+  runsFor(plan.meals).every((run, i) => lunches.filter((d) => keeps(d) >= mustKeep(run)).length > i);
+
+/**
+ * Pick one dish per run. Dishes in `avoid` come last, and the same protein doesn't
+ * follow itself or fill more than two runs unless there is nothing else.
+ */
+export function pickMeals(plan: WeekPlan, prefs: Preferences, avoid: (string | null)[] = []): string[] {
+  const ranked = buildDeck(lunchesFor(plan), { ...EMPTY_FILTERS, mode: "work" }, { ...prefs, exclude: new Set() });
+  const pool = [...ranked.filter((d) => !avoid.includes(d.id)), ...ranked.filter((d) => avoid.includes(d.id))];
+  const picked: Dish[] = [];
+  for (const run of runsFor(plan.meals)) {
+    const left = pool.filter((d) => !picked.includes(d) && keeps(d) >= mustKeep(run));
+    const main = (d: Dish) => d.protein[0];
+    const next =
+      left.find((d) => main(d) !== picked.at(-1)?.protein[0] && picked.filter((x) => main(x) === main(d)).length < 2) ??
+      left.find((d) => main(d) !== picked.at(-1)?.protein[0]) ??
+      left[0];
+    if (next) picked.push(next);
   }
-  return { ...plan, days, bought: [] };
+  return picked.map((d) => d.id);
+}
+
+/** Another dish for run `index`. Ones already turned down come back only when nothing new is left. */
+export function swapMeal(plan: WeekPlan, prefs: Preferences, meals: string[], index: number, rejected: string[]): string | null {
+  const run = runsFor(plan.meals)[index];
+  const options = buildDeck(lunchesFor(plan), { ...EMPTY_FILTERS, mode: "work" }, { ...prefs, exclude: new Set(meals) }).filter((d) => keeps(d) >= mustKeep(run));
+  const fresh = options.filter((d) => !rejected.includes(d.id));
+  const near = [meals[index - 1], meals[index + 1]].map((id) => id && dishById.get(id)?.protein[0]);
+  const pool = fresh.length ? fresh : options;
+  return (pool.find((d) => !near.includes(d.protein[0])) ?? pool[0])?.id ?? null;
+}
+
+/** "High protein, no microwave", or a shrug when every answer is the widest one. */
+export function settingsText(plan: WeekPlan): string {
+  const parts: string[] = [];
+  if (plan.goal === "protein") parts.push("high protein");
+  if (plan.goal === "light") parts.push(`up to ${LIGHT_KCAL} kcal`);
+  if (!plan.microwave) parts.push("no microwave");
+  if (plan.maxMinutes !== null) parts.push(`${plan.maxMinutes} min or less`);
+  if (plan.eat.length < PROTEINS.length) parts.push(PROTEINS.filter((p) => plan.eat.includes(p.value)).map((p) => p.label.toLowerCase()).join(" and ") + " only");
+  const text = parts.join(", ");
+  return text ? text[0].toUpperCase() + text.slice(1) : "Any kind of lunch";
+}
+
+/** ["a", "b"] → ["a", "a", "a", "b", "b"] */
+export const spread = (meals: string[]): string[] => meals.flatMap((id, i) => Array<string>(runsFor(meals.length)[i]).fill(id));
+
+/** "Monday to Wednesday" for run `index` of a week with this many dishes. */
+export function daySpan(meals: number, index: number): string {
+  const runs = runsFor(meals);
+  const start = runs.slice(0, index).reduce((s, n) => s + n, 0);
+  const last = start + runs[index] - 1;
+  if (last === start) return DAYS[start];
+  return `${DAYS[start]} ${last === start + 1 ? "and" : "to"} ${DAYS[last]}`;
 }
 
 export interface DayNote {
   text: string;
-  warn?: boolean;
+  /** Portions to cook the evening before. Missing when the box is already in the fridge. */
+  cook?: number;
 }
 
-/** "Cook Sunday evening" on the first day of a run, "from the fridge" after it, and a nudge when it won't last. */
-export function dayNotes(days: (string | null)[]): (DayNote | null)[] {
-  let start = 0;
-  return days.map((id, i) => {
-    if (!id) return null;
-    if (i === 0 || days[i - 1] !== id) start = i;
-    if (i === start) return { text: `Cook ${i === 0 ? "Sunday" : DAYS[i - 1]} evening` };
-    const keeps = recipeOf(id)?.pack?.days ?? 1;
-    // Cooked the evening before `start`, so this box is i - start + 1 days old.
-    if (i - start + 1 > keeps) return { text: `Keeps ${keeps} ${keeps === 1 ? "day" : "days"}, so cook again`, warn: true };
-    return { text: "From the fridge" };
-  });
+const evening = (day: number) => `${day === 0 ? "Sunday" : DAYS[day - 1]} evening`;
+
+/** What to do for each lunch. A run longer than the dish keeps is split into even batches. */
+export function dayNotes(days: (string | null)[], people = 1): (DayNote | null)[] {
+  const notes: (DayNote | null)[] = days.map(() => null);
+  for (let start = 0; start < days.length; ) {
+    let end = start + 1;
+    while (end < days.length && days[end] === days[start]) end++;
+    const id = days[start];
+    if (id) {
+      const length = end - start;
+      const batches = Math.ceil(length / (recipeOf(id)?.pack?.days ?? 1));
+      let day = start;
+      for (let b = 0; b < batches; b++) {
+        const size = Math.ceil((length - b) / batches);
+        const cook = size * people;
+        const what = b > 0 ? "Cook it again" : cook > 1 ? `Cook ${cook} portions` : "Cook it";
+        notes[day] = { text: `${what} ${evening(day)}`, cook };
+        for (let i = day + 1; i < day + size; i++) notes[i] = { text: "From the fridge" };
+        day += size;
+      }
+    }
+    start = end;
+  }
+  return notes;
+}
+
+/** "Sunday, Tuesday and Thursday" for the days in the plan that start with cooking. */
+export function cookingEvenings(notes: (DayNote | null)[]): string {
+  const names = notes.flatMap((n, i) => (n?.cook ? [i === 0 ? "Sunday" : DAYS[i - 1]] : []));
+  return names.length > 1 ? `${names.slice(0, -1).join(", ")} and ${names.at(-1)}` : (names[0] ?? "");
 }
 
 export function weekAverage(days: (string | null)[]) {

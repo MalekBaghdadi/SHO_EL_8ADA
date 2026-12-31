@@ -1,4 +1,4 @@
-import type { Meal, Mode, Mood, Protein, Quick, Source } from "../types";
+import type { Goal, Meal, Mode, Mood, Protein, Quick, Source } from "../types";
 
 export const MODES: { value: Mode; label: string; ask: string }[] = [
   { value: "all", label: "Everything", ask: "Sho el 8ada?" },
@@ -34,6 +34,20 @@ export const MOODS: { value: Mood; label: string }[] = [
   { value: "sweet", label: "Sweet" },
   { value: "spicy", label: "Spicy" },
   { value: "fresh", label: "Fresh" },
+];
+
+export const LIGHT_KCAL = 450;
+
+export const GOALS: { value: Goal; label: string; hint: string }[] = [
+  { value: "any", label: "Anything good", hint: "No limits" },
+  { value: "protein", label: "High protein", hint: "25 g or more" },
+  { value: "light", label: "Lighter", hint: `${LIGHT_KCAL} kcal or less` },
+];
+
+export const TIMES: { value: number | null; label: string }[] = [
+  { value: 25, label: "25 min" },
+  { value: 45, label: "45 min" },
+  { value: null, label: "Any" },
 ];
 
 const QUICK_LABEL: Record<Quick, string> = {

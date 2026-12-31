@@ -2,16 +2,16 @@
 
 **Live: https://malekbaghdadi.github.io/SHO_EL_8ADA/**
 
-The daily question ("what are we eating?") answered. Swipe through 200 Lebanese and international dishes, or let the app pick.
+The daily question ("what are we eating?") answered. Swipe through 240 Lebanese and international dishes, or let the app pick.
 
 - **Decide:** swipe right for "yalla, this one", left to skip, or tap **Decide for me**. Undo if you change your mind.
 - **Three modes:**
   - *Everything*, filtered by meal, protein, home or out, and mood.
   - *Work lunch*: dishes that travel well, with how long they keep and whether they need a microwave.
   - *Gym*: at least 25 g of protein, no more than 600 kcal.
-- **Recipes:** 55 dishes have a full recipe in the app, with calories and macros. Every dish links to a recipe online and a video search.
+- **Recipes:** 133 dishes have a full recipe in the app, with calories and macros. Every dish links to a recipe online and a video search.
 - **Browse:** search in English, Arabizi or Arabic (`7ommos`, `hummus` and `حمص` all work), also by ingredient.
-- **My week:** plans Monday to Friday lunches and adds up one shopping list, sorted by aisle.
+- **My week:** a three-question wizard plans Monday to Friday. Choose how many different meals you want (1 to 5), the kind of lunch, whether work has a microwave, how long you want to cook and what you eat. Swap any meal, then get one shopping list sorted by aisle and the evenings you need to cook. A dish never sits in the fridge longer than it keeps.
 - **Learns quietly:** picks and skips nudge future suggestions; favorites come up more; recent picks take a few days off.
 - **Private:** favorites, history and plans stay on the device. No account, no server, no tracking.
 - **Installable** on a phone (Add to Home Screen) and works offline. Photos are kept once you have seen them.

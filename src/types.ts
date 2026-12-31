@@ -69,19 +69,29 @@ export interface Recipe {
   pack?: Pack;
 }
 
-/** Which dish goes on Monday to Friday. */
+export type Goal = "any" | "protein" | "light";
+
+/** Which dish goes on Monday to Friday, and the wizard answers that filled it. */
 export interface WeekPlan {
   days: (string | null)[];
   people: number;
-  style: "batch" | "daily";
-  gymOnly: boolean;
+  /** How many different dishes to spread over the five days, 1 to 5. */
+  meals: number;
+  goal: Goal;
+  microwave: boolean;
+  /** What the person eats. Dishes with anything else are left out. */
+  eat: Protein[];
+  maxMinutes: number | null;
   bought: string[];
 }
 
 export const EMPTY_WEEK: WeekPlan = {
   days: [null, null, null, null, null],
   people: 1,
-  style: "batch",
-  gymOnly: false,
+  meals: 3,
+  goal: "any",
+  microwave: true,
+  eat: ["chicken", "meat", "fish", "veggie"],
+  maxMinutes: null,
   bought: [],
 };

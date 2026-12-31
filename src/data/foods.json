@@ -11,6 +11,10 @@
   "label": "Lean minced beef",
   "aisle": "meat"
  },
+ "beef-mince": {
+  "label": "Minced beef",
+  "aisle": "meat"
+ },
  "turkey-mince": {
   "label": "Lean minced turkey",
   "aisle": "meat"
@@ -31,8 +35,16 @@
   "label": "Lean steak",
   "aisle": "meat"
  },
+ "lamb-lean": {
+  "label": "Lean lamb",
+  "aisle": "meat"
+ },
  "beef-stew": {
   "label": "Lean stewing beef",
+  "aisle": "meat"
+ },
+ "turkey-bacon": {
+  "label": "Turkey bacon",
   "aisle": "meat"
  },
  "tuna-can": {
@@ -43,6 +55,10 @@
  },
  "salmon": {
   "label": "Salmon fillet",
+  "aisle": "fish"
+ },
+ "cod": {
+  "label": "Cod fillet",
   "aisle": "fish"
  },
  "tilapia": {
@@ -95,12 +111,20 @@
   "label": "Parmesan",
   "aisle": "dairy"
  },
+ "cheddar": {
+  "label": "Cheddar",
+  "aisle": "dairy"
+ },
  "milk-1": {
   "label": "Low-fat milk",
   "aisle": "dairy"
  },
  "butter": {
   "label": "Butter",
+  "aisle": "dairy"
+ },
+ "sour-cream-light": {
+  "label": "Light sour cream",
   "aisle": "dairy"
  },
  "rice": {
@@ -127,12 +151,20 @@
   "label": "Short pasta",
   "aisle": "pantry"
  },
+ "ww-pasta": {
+  "label": "Whole-wheat pasta",
+  "aisle": "pantry"
+ },
  "rice-noodles": {
   "label": "Rice noodles",
   "aisle": "pantry"
  },
  "oats": {
   "label": "Oats",
+  "aisle": "pantry"
+ },
+ "flour": {
+  "label": "Flour",
   "aisle": "pantry"
  },
  "ww-bread": {
@@ -263,6 +295,10 @@
   "each": 20,
   "unit": "tbsp"
  },
+ "sugar": {
+  "label": "Sugar",
+  "aisle": "pantry"
+ },
  "cornstarch": {
   "label": "Cornstarch",
   "aisle": "pantry",
@@ -289,6 +325,10 @@
   "each": 16,
   "unit": "tbsp"
  },
+ "light-mayo": {
+  "label": "Light mayo",
+  "aisle": "pantry"
+ },
  "salsa": {
   "label": "Tomato salsa",
   "aisle": "pantry"
@@ -310,6 +350,10 @@
   "aisle": "pantry",
   "each": 400,
   "unit": "can"
+ },
+ "broth": {
+  "label": "Chicken broth",
+  "aisle": "pantry"
  },
  "pesto": {
   "label": "Basil pesto",
@@ -477,6 +521,10 @@
   "each": 30,
   "unit": ""
  },
+ "radish": {
+  "label": "Radishes",
+  "aisle": "produce"
+ },
  "banana": {
   "label": "Bananas",
   "aisle": "produce",
@@ -527,6 +575,14 @@
   "label": "Rocca",
   "aisle": "produce"
  },
+ "raisins": {
+  "label": "Raisins",
+  "aisle": "pantry"
+ },
+ "coconut-milk": {
+  "label": "Coconut milk",
+  "aisle": "pantry"
+ },
  "oil": {
   "label": "Vegetable oil",
   "aisle": "pantry",
@@ -538,5 +594,85 @@
   "aisle": "pantry",
   "each": 9,
   "unit": "tbsp"
+ },
+ "breadcrumbs": {
+  "label": "Breadcrumbs",
+  "aisle": "pantry"
+ },
+ "molokhia": {
+  "label": "Mloukhieh leaves, frozen",
+  "aisle": "frozen"
+ },
+ "okra": {
+  "label": "Frozen okra",
+  "aisle": "frozen"
+ },
+ "grape-leaves": {
+  "label": "Vine leaves, in a jar",
+  "aisle": "pantry"
+ },
+ "cooking-cream": {
+  "label": "Cooking cream",
+  "aisle": "dairy"
+ },
+ "cashews": {
+  "label": "Cashews",
+  "aisle": "pantry"
+ },
+ "bean-sprouts": {
+  "label": "Bean sprouts",
+  "aisle": "produce"
+ },
+ "turkey-sausage": {
+  "label": "Smoked turkey sausage",
+  "aisle": "meat"
+ },
+ "baguette": {
+  "label": "Baguette",
+  "aisle": "bakery"
+ },
+ "roast-beef-deli": {
+  "label": "Sliced roast beef",
+  "aisle": "meat"
+ },
+ "egg-noodles": {
+  "label": "Egg noodles",
+  "aisle": "pantry"
+ },
+ "kimchi": {
+  "label": "Kimchi",
+  "aisle": "dairy"
+ },
+ "oyster-sauce": {
+  "label": "Oyster sauce",
+  "aisle": "pantry",
+  "each": 18,
+  "unit": "tbsp"
+ },
+ "halloumi": {
+  "label": "Halloumi",
+  "aisle": "dairy"
+ },
+ "chickpeas-dry": {
+  "label": "Dried chickpeas",
+  "aisle": "pantry"
+ },
+ "apricots": {
+  "label": "Dried apricots",
+  "aisle": "pantry"
+ },
+ "pumpkin": {
+  "label": "Pumpkin",
+  "aisle": "produce"
+ },
+ "tomato-ketchup": {
+  "label": "Ketchup",
+  "aisle": "pantry",
+  "each": 17,
+  "unit": "tbsp"
+ },
+ "pineapple": {
+  "label": "Pineapple",
+  "aisle": "produce"
  }
 }

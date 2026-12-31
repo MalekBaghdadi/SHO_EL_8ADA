@@ -1824,5 +1824,243 @@
    "fiber": 4.5
   },
   "label": "Breadcrumbs"
+ },
+ "molokhia": {
+  "fdcId": 168420,
+  "usda": "Jute, potherb, cooked, boiled, drained, without salt",
+  "aisle": "frozen",
+  "per100g": {
+   "kcal": 37.0,
+   "protein": 3.68,
+   "carbs": 7.29,
+   "fat": 0.2,
+   "fiber": 2.0
+  },
+  "label": "Mloukhieh leaves, frozen"
+ },
+ "okra": {
+  "fdcId": 169262,
+  "usda": "Okra, frozen, unprepared",
+  "aisle": "frozen",
+  "per100g": {
+   "kcal": 30.0,
+   "protein": 1.69,
+   "carbs": 6.63,
+   "fat": 0.25,
+   "fiber": 2.2
+  },
+  "label": "Frozen okra"
+ },
+ "grape-leaves": {
+  "fdcId": 169393,
+  "usda": "Grape leaves, canned",
+  "aisle": "pantry",
+  "per100g": {
+   "kcal": 69.0,
+   "protein": 4.27,
+   "carbs": 11.71,
+   "fat": 1.97,
+   "fiber": 9.9
+  },
+  "label": "Vine leaves, in a jar"
+ },
+ "cooking-cream": {
+  "fdcId": 170857,
+  "usda": "Cream, fluid, light (coffee cream or table cream)",
+  "aisle": "dairy",
+  "per100g": {
+   "kcal": 195.0,
+   "protein": 2.96,
+   "carbs": 3.66,
+   "fat": 19.1,
+   "fiber": 0
+  },
+  "label": "Cooking cream"
+ },
+ "cashews": {
+  "fdcId": 170162,
+  "usda": "Nuts, cashew nuts, raw",
+  "aisle": "pantry",
+  "per100g": {
+   "kcal": 553.0,
+   "protein": 18.22,
+   "carbs": 30.19,
+   "fat": 43.85,
+   "fiber": 3.3
+  },
+  "label": "Cashews"
+ },
+ "bean-sprouts": {
+  "fdcId": 169957,
+  "usda": "Mung beans, mature seeds, sprouted, raw",
+  "aisle": "produce",
+  "per100g": {
+   "kcal": 30.0,
+   "protein": 3.04,
+   "carbs": 5.94,
+   "fat": 0.18,
+   "fiber": 1.8
+  },
+  "label": "Bean sprouts"
+ },
+ "turkey-sausage": {
+  "fdcId": 174606,
+  "usda": "Sausage, turkey, hot, smoked",
+  "aisle": "meat",
+  "per100g": {
+   "kcal": 158.0,
+   "protein": 15.05,
+   "carbs": 4.65,
+   "fat": 8.75,
+   "fiber": 0.3
+  },
+  "label": "Smoked turkey sausage"
+ },
+ "baguette": {
+  "fdcId": 172675,
+  "usda": "Bread, french or vienna (includes sourdough)",
+  "aisle": "bakery",
+  "per100g": {
+   "kcal": 272.0,
+   "protein": 10.75,
+   "carbs": 51.88,
+   "fat": 2.42,
+   "fiber": 2.2
+  },
+  "label": "Baguette"
+ },
+ "roast-beef-deli": {
+  "fdcId": 174570,
+  "usda": "Roast beef, deli style, prepackaged, sliced",
+  "aisle": "meat",
+  "per100g": {
+   "kcal": 115.0,
+   "protein": 18.62,
+   "carbs": 0.64,
+   "fat": 3.69,
+   "fiber": 0
+  },
+  "label": "Sliced roast beef"
+ },
+ "egg-noodles": {
+  "fdcId": 169731,
+  "usda": "Noodles, egg, dry, enriched",
+  "aisle": "pantry",
+  "per100g": {
+   "kcal": 384.0,
+   "protein": 14.16,
+   "carbs": 71.27,
+   "fat": 4.44,
+   "fiber": 3.3
+  },
+  "label": "Egg noodles"
+ },
+ "kimchi": {
+  "fdcId": 170392,
+  "usda": "Cabbage, kimchi",
+  "aisle": "dairy",
+  "per100g": {
+   "kcal": 15.0,
+   "protein": 1.1,
+   "carbs": 2.4,
+   "fat": 0.5,
+   "fiber": 1.6
+  },
+  "label": "Kimchi"
+ },
+ "oyster-sauce": {
+  "fdcId": 174529,
+  "usda": "Sauce, oyster, ready-to-serve",
+  "aisle": "pantry",
+  "per100g": {
+   "kcal": 51.0,
+   "protein": 1.35,
+   "carbs": 10.92,
+   "fat": 0.25,
+   "fiber": 0.3
+  },
+  "label": "Oyster sauce",
+  "each": 18,
+  "unit": "tbsp"
+ },
+ "halloumi": {
+  "fdcId": 172224,
+  "usda": "Cheese, white, queso blanco",
+  "aisle": "dairy",
+  "per100g": {
+   "kcal": 310.0,
+   "protein": 20.38,
+   "carbs": 2.53,
+   "fat": 24.31,
+   "fiber": 0
+  },
+  "label": "Halloumi"
+ },
+ "chickpeas-dry": {
+  "fdcId": 173756,
+  "usda": "Chickpeas (garbanzo beans, bengal gram), mature seeds, raw",
+  "aisle": "pantry",
+  "per100g": {
+   "kcal": 378.0,
+   "protein": 20.47,
+   "carbs": 62.95,
+   "fat": 6.04,
+   "fiber": 12.2
+  },
+  "label": "Dried chickpeas"
+ },
+ "apricots": {
+  "fdcId": 173941,
+  "usda": "Apricots, dried, sulfured, uncooked",
+  "aisle": "pantry",
+  "per100g": {
+   "kcal": 241.0,
+   "protein": 3.39,
+   "carbs": 62.64,
+   "fat": 0.51,
+   "fiber": 7.3
+  },
+  "label": "Dried apricots"
+ },
+ "pumpkin": {
+  "fdcId": 168448,
+  "usda": "Pumpkin, raw",
+  "aisle": "produce",
+  "per100g": {
+   "kcal": 26.0,
+   "protein": 1.0,
+   "carbs": 6.5,
+   "fat": 0.1,
+   "fiber": 0.5
+  },
+  "label": "Pumpkin"
+ },
+ "tomato-ketchup": {
+  "fdcId": 168556,
+  "usda": "Catsup",
+  "aisle": "pantry",
+  "per100g": {
+   "kcal": 101.0,
+   "protein": 1.04,
+   "carbs": 27.4,
+   "fat": 0.1,
+   "fiber": 0.3
+  },
+  "label": "Ketchup",
+  "each": 17,
+  "unit": "tbsp"
+ },
+ "pineapple": {
+  "fdcId": 169124,
+  "usda": "Pineapple, raw, all varieties",
+  "aisle": "produce",
+  "per100g": {
+   "kcal": 50.0,
+   "protein": 0.54,
+   "carbs": 13.12,
+   "fat": 0.12,
+   "fiber": 1.4
+  },
+  "label": "Pineapple"
  }
 }

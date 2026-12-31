@@ -802,5 +802,165 @@
  "chicken-corn-stew": {
   "site": "Well Plated",
   "url": "https://www.wellplated.com/chicken-tortilla-soup/"
+ },
+ "kafta-sayniyeh": {
+  "site": "Zaatar & Zaytoun",
+  "url": "https://zaatarandzaytoun.com/kafta-bil-sanieh-lebanese-baked-kafta/"
+ },
+ "djej-batata": {
+  "site": "Zaatar & Zaytoun",
+  "url": "https://zaatarandzaytoun.com/lemon-garlic-chicken/"
+ },
+ "salatet-batata": {
+  "site": "Maureen Abood",
+  "url": "https://maureenabood.com/lebanese-potato-salad-with-scallions-and-mint/"
+ },
+ "white-bean-salad": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/white-bean-salad/"
+ },
+ "halloumi-wrap": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/grilled-halloumi/"
+ },
+ "hummus-wrap": {
+  "site": "Love and Lemons",
+  "url": "https://www.loveandlemons.com/spinach-hummus-wrap/"
+ },
+ "caesar-wrap": {
+  "site": "Budget Bytes",
+  "url": "https://www.budgetbytes.com/chicken-caesar-wrap/"
+ },
+ "club-sandwich": {
+  "site": "Skinnytaste",
+  "url": "https://www.skinnytaste.com/turkey-club/"
+ },
+ "egg-salad-sandwich": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/egg-salad-sandwich/"
+ },
+ "roast-beef-sandwich": {
+  "site": "Skinnytaste",
+  "url": "https://www.skinnytaste.com/roast-beef-arugula-and-shaved-parmesan/"
+ },
+ "banh-mi": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/banh-mi-vietnamese-sandwich/"
+ },
+ "chicken-souvlaki": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/chicken-souvlaki-tzatziki/"
+ },
+ "quesadilla": {
+  "site": "Skinnytaste",
+  "url": "https://www.skinnytaste.com/chicken-quesadillas/"
+ },
+ "empanadas": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/beef-empanadas/"
+ },
+ "tuna-pasta-salad": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/tuna-pasta-salad/"
+ },
+ "tuna-bean-salad": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/white-bean-tuna-salad/"
+ },
+ "nicoise": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/tuna-nicoise-salad/"
+ },
+ "orzo-salad": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/greek-orzo-salad/"
+ },
+ "bean-salad": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/three-bean-salad/"
+ },
+ "frittata": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/vegetable-frittata/"
+ },
+ "spanish-tortilla": {
+  "site": "The Mediterranean Dish",
+  "url": "https://www.themediterraneandish.com/spanish-tortilla-recipe/"
+ },
+ "onigiri": {
+  "site": "Just One Cookbook",
+  "url": "https://www.justonecookbook.com/tuna-mayo-onigiri/"
+ },
+ "bibimbap": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/bibimbap/"
+ },
+ "bulgogi": {
+  "site": "Fit Foodie Finds",
+  "url": "https://fitfoodiefinds.com/beef-bulgogi-bowls/"
+ },
+ "kung-pao": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/kung-pao-chicken/"
+ },
+ "cashew-chicken": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/chinese-cashew-chicken/"
+ },
+ "chow-mein": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/chicken-chow-mein/"
+ },
+ "biryani": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/biryani/"
+ },
+ "chana-masala": {
+  "site": "Eating Bird Food",
+  "url": "https://www.eatingbirdfood.com/easy-chana-masala/"
+ },
+ "rajma": {
+  "site": "Swasthi's Recipes",
+  "url": "https://www.indianhealthyrecipes.com/rajma-recipe-rajma-masala-recipe/"
+ },
+ "red-beans-rice": {
+  "site": "Budget Bytes",
+  "url": "https://www.budgetbytes.com/vegan-red-beans-rice/"
+ },
+ "jambalaya": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/jambalaya-recipe/"
+ },
+ "chicken-rice-peas": {
+  "site": "Skinnytaste",
+  "url": "https://www.skinnytaste.com/arroz-con-pollo-lightened-up/"
+ },
+ "ropa-vieja": {
+  "site": "Skinnytaste",
+  "url": "https://www.skinnytaste.com/ropa-vieja/"
+ },
+ "beef-stew": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/beef-stew/"
+ },
+ "shepherds-pie": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/cottage-pie/"
+ },
+ "minestrone": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/minestrone-soup/"
+ },
+ "penne-arrabbiata": {
+  "site": "RecipeTin Eats",
+  "url": "https://www.recipetineats.com/penne-all-arrabbiata-spicy-tomato-pasta/"
+ },
+ "turkey-meatball-pasta": {
+  "site": "The Mediterranean Dish",
+  "url": "https://www.themediterraneandish.com/turkey-meatballs-recipe/"
+ },
+ "salmon-patties": {
+  "site": "Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/salmon-patties/"
  }
 }

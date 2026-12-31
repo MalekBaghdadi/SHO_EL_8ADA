@@ -181,3 +181,11 @@ export const HeatIcon = (p: P) => (
     <path d="M8 4.5c-1.8 2 1.8 3.5 0 6M12.5 4.5c-1.8 2 1.8 3.5 0 6M17 4.5c-1.8 2 1.8 3.5 0 6M4 14h16M6 14c0 3.5 2.5 5.5 6 5.5s6-2 6-5.5" />
   </Svg>
 );
+
+export const SlidersIcon = (p: P) => (
+  <Svg {...p}>
+    <path d="M4 8h8M18 8h2M4 16h2M12 16h8" />
+    <circle cx="15" cy="8" r="2.6" />
+    <circle cx="9" cy="16" r="2.6" />
+  </Svg>
+);

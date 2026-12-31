@@ -8,6 +8,19 @@ const base = "/SHO_EL_8ADA/";
 
 export default defineConfig({
   base,
+  build: {
+    // Separate files for libraries and recipes, so an update only downloads the part that changed.
+    rolldownOptions: {
+      output: {
+        codeSplitting: {
+          groups: [
+            { name: "vendor", test: /node_modules/ },
+            { name: "recipes", test: /src[\\/]data[\\/]/ },
+          ],
+        },
+      },
+    },
+  },
   define: { __APP_VERSION__: JSON.stringify(pkg.version) },
   plugins: [
     react(),
