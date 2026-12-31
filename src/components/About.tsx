@@ -68,6 +68,7 @@ export default function About({ open, onClose, theme, onTheme, onResetTaste }: P
             </li>
           ))}
         </ul>
+        <p>Version {__APP_VERSION__}. Updates install by themselves.</p>
       </div>
     </Sheet>
   );

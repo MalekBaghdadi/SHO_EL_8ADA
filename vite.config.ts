@@ -1,16 +1,19 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import { VitePWA } from "vite-plugin-pwa";
+import pkg from "./package.json" with { type: "json" };
 
 // Served from https://malekbaghdadi.github.io/SHO_EL_8ADA/
 const base = "/SHO_EL_8ADA/";
 
 export default defineConfig({
   base,
+  define: { __APP_VERSION__: JSON.stringify(pkg.version) },
   plugins: [
     react(),
     VitePWA({
       registerType: "autoUpdate",
+      injectRegister: false, // src/lib/update.ts does it, and switches to new versions
       includeAssets: ["favicon.png", "apple-touch-icon.png"],
       manifest: {
         name: "Sho El 8ada",
@@ -28,6 +31,9 @@ export default defineConfig({
         ],
       },
       workbox: {
+        // A new version takes over as soon as it has downloaded.
+        skipWaiting: true,
+        clientsClaim: true,
         globPatterns: ["**/*.{js,css,html,woff2,png}"],
         globIgnores: ["**/og.png"],
         runtimeCaching: [

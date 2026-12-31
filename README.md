@@ -33,6 +33,9 @@ npm run deploy
 
 Builds the site and publishes `dist/` to the `gh-pages` branch, which GitHub Pages serves. Takes about a minute to go live.
 
+Installed apps update themselves: they check when opened or brought back to the screen, and switch without a reinstall
+(see [`src/lib/update.ts`](src/lib/update.ts)). Raise `version` in `package.json` with each release; the ⓘ screen shows it.
+
 ## Editing dishes
 
 All dishes live in [`src/data/dishes.ts`](src/data/dishes.ts), one row each:
